@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hung. — holy sh*t, i’m hung.</title>
+<meta name="description" content="hung. is a clean electrolyte drink in blue raspberry. 400 mg sodium, 0 g sugar, 0 mg caffeine, eight proposed ingredients and nothing to hide. Join the waitlist.">
+<meta name="theme-color" content="#A6CFF0">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- social sharing: https://hamburgerowen-cmyk.github.io/hung-website/ is the full site address, ending in a slash -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="hung.">
+<meta property="og:title" content="hung. — holy sh*t, i’m hung.">
+<meta property="og:description" content="A clean electrolyte drink in blue raspberry. Zero sugar, zero caffeine, nothing to hide. Join the waitlist.">
+<meta property="og:url" content="https://hamburgerowen-cmyk.github.io/hung-website/">
+<meta property="og:image" content="https://hamburgerowen-cmyk.github.io/hung-website/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="hung. — holy sh*t, i’m hung. Electrolyte drink, blue raspberry.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="hung. — holy sh*t, i’m hung.">
+<meta name="twitter:description" content="A clean electrolyte drink in blue raspberry. Zero sugar, zero caffeine, nothing to hide.">
+<meta name="twitter:image" content="https://hamburgerowen-cmyk.github.io/hung-website/og-image.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.0.18/index.css">
+<style>
+:root{color-scheme:light;--blue:#A6CFF0;--blue-d:#7fb4df;--bg:#F8F8F5;--ink:#111111;--al:#C4C4C4;--mute:#5d5d5a;--rule:rgba(17,17,17,.14);--f:"Inter Variable",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:2px;text-decoration:none;font-weight:600;font-size:15px;cursor:pointer;transition:background .2s,color .2s}
+.btn.ghost{background:transparent;color:var(--ink)}
+@media(hover:hover){.btn:hover{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--bg)}}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+h1,h2,.pname,.btn,.occ h3,.idet .big,.ok h3,.tag2{text-transform:lowercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<style>
+#boot{min-height:100vh;display:grid;place-items:center;text-align:center}
+#boot b{font-size:clamp(56px,10vw,120px);font-weight:800;letter-spacing:-.05em;line-height:1}
+#boot span{display:block;margin-top:12px;color:var(--mute)}
+</style>
+<div id="root"><div id="boot"><div><b>hung.</b><span>holy sh*t, i’m hung.</span></div></div></div>
+
+<style>
+/* banner + nav */
+.proto{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:8px 16px}
+.proto b{font-weight:600}
+nav.top{position:sticky;top:0;z-index:20;background:rgba(248,248,245,.86);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--rule)}
+nav.top>.wrap:not(.drawer){display:flex;align-items:center;gap:28px;height:64px}
+.logo{font-weight:800;font-size:26px;letter-spacing:-.05em;text-decoration:none;line-height:1}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{text-decoration:none;font-size:15px;color:var(--mute);padding:10px 0}.links a:hover{color:var(--ink)}
+nav.top .btn{min-height:40px;padding:0 18px;font-size:14px}
+.menu{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;cursor:pointer;font-size:15px;font-weight:600}
+.drawer{display:none}
+@media(max-width:820px){.links{display:none}.menu{display:block}nav.top .btn{display:none}
+ .drawer.open{display:grid;border-top:1px solid var(--rule);padding:8px clamp(16px,4vw,40px) 18px}.drawer a{padding:14px 0;text-decoration:none;font-size:20px;font-weight:600;border-bottom:1px solid var(--rule)}.drawer .btn{margin-top:16px}}
+
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:24px;min-height:calc(100vh - 100px);padding-top:24px;padding-bottom:24px}
+.hero h1{font-size:clamp(48px,7.4vw,104px);line-height:.95;letter-spacing:-.055em;font-weight:750}
+.hero .sub{font-size:clamp(18px,1.6vw,21px);color:var(--mute);margin-top:24px;max-width:30ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.hero .facts b{color:var(--ink);font-weight:650}
+.kicker{font-size:15px;color:var(--mute);margin-bottom:22px}
+.kicker i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--blue);margin-right:10px;font-style:normal;vertical-align:0}
+.stagebox{position:relative;height:min(78vh,760px);min-height:480px}
+.stagebox:before{content:"";position:absolute;left:50%;top:50%;width:min(86%,560px);aspect-ratio:1;transform:translate(-50%,-52%);border-radius:50%;background:var(--blue);opacity:.55}
+.stage{position:absolute;inset:0;touch-action:pan-y;cursor:grab}.stage:active{cursor:grabbing}
+.stage canvas{display:block;width:100%!important;height:100%!important}
+.ctrls{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);display:flex;gap:0;background:rgba(248,248,245,.9);border:1px solid var(--rule);border-radius:2px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);z-index:2;max-width:100%;overflow-x:auto}
+.ctrls button{min-height:44px;min-width:44px;padding:0 14px;border:0;border-right:1px solid var(--rule);background:none;cursor:pointer;font-size:14px;white-space:nowrap}
+.ctrls button:last-child{border-right:0}
+.ctrls button:hover{background:rgba(166,207,240,.35)}
+.ctrls button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hint{position:absolute;top:8px;right:0;font-size:13px;color:var(--mute);z-index:2}
+.loading{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-top:40px}.stagebox{height:64vh;min-height:420px;order:2}.hint{display:none}}
+</style>
+
+<style>
+/* sections shared */
+section{padding:clamp(80px,11vw,150px) 0}
+.eyebrow{font-size:15px;color:var(--mute);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:28px;height:1px;background:currentColor}
+h2{font-size:clamp(38px,5.6vw,76px);line-height:1;letter-spacing:-.05em;font-weight:750}
+.lede{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:56ch;margin-top:22px}
+.note{font-size:13px;color:var(--mute);margin-top:28px;max-width:80ch}
+
+/* electrolytes */
+#electrolytes{background:var(--blue)}
+#electrolytes .eyebrow,#electrolytes .lede,#electrolytes .note{color:#24435c}
+.ely{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:64px;border-top:1px solid rgba(17,17,17,.3)}
+.ely>div{padding:28px 28px 8px 0;border-right:1px solid rgba(17,17,17,.3)}
+.ely>div+div{padding-left:28px}.ely>div:last-child{border-right:0}
+.num{font-size:clamp(72px,10vw,148px);font-weight:780;letter-spacing:-.06em;line-height:.9;font-variant-numeric:tabular-nums}
+.num small{font-size:.26em;letter-spacing:-.02em;font-weight:600;margin-left:6px}
+.ely h3{font-size:22px;letter-spacing:-.02em;margin-top:18px;font-weight:650}
+.ely p{color:#1f3b52;margin-top:10px;max-width:36ch}
+.dv{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:13px;color:#24435c;font-variant-numeric:tabular-nums}
+.dv span{flex:1;height:4px;background:rgba(17,17,17,.15);position:relative;max-width:180px}
+.dv span i{position:absolute;inset:0 auto 0 0;background:var(--ink);width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1) .2s}
+@media(max-width:760px){.ely{grid-template-columns:1fr}.ely>div,.ely>div+div{border-right:0;border-bottom:1px solid rgba(17,17,17,.3);padding:28px 0}}
+</style>
+
+<style>
+/* ingredients */
+.ing{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);margin-top:64px;align-items:start}
+.ilist{border-top:1px solid var(--ink)}
+.irow{border-bottom:1px solid var(--rule)}
+.irow>button{display:grid;grid-template-columns:44px 1fr auto;align-items:center;width:100%;min-height:64px;padding:12px 0;background:none;border:0;text-align:left;cursor:pointer;font-size:clamp(18px,1.7vw,22px);letter-spacing:-.02em;font-weight:550;transition:padding .25s}
+.irow>button .n{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;letter-spacing:0}
+.irow>button .t{font-size:13px;color:var(--mute);letter-spacing:0;font-weight:450}
+.irow>button:hover{padding-left:8px}
+.irow.on>button{padding-left:8px}
+.irow.on>button .nm{text-decoration:underline;text-decoration-color:var(--blue-d);text-decoration-thickness:3px;text-underline-offset:6px}
+.idet{position:sticky;top:96px;background:#fff;border:1px solid var(--rule);padding:clamp(24px,3.5vw,44px);min-height:520px}
+.idet .big{font-size:clamp(34px,4vw,54px);letter-spacing:-.045em;line-height:1;font-weight:750}
+.idet .tag{display:inline-block;margin-top:16px;font-size:13px;padding:4px 10px;background:var(--blue);border-radius:2px}
+.idet .tag.ev{background:#eee;border:1px dashed #888}
+.idet dl{margin:28px 0 0;display:grid;grid-template-columns:150px minmax(0,1fr);border-top:1px solid var(--rule)}
+.idet dt,.idet dd{margin:0;padding:14px 0;border-bottom:1px solid var(--rule)}
+.idet dt{font-size:13px;color:var(--mute);padding-top:17px}
+.idet dd{font-size:16px}
+.fade{animation:fd .45s ease}@keyframes fd{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.inline{display:none}
+@media(max-width:860px){.ing{grid-template-columns:1fr}.idet.side{display:none}.irow.on .inline{display:block;padding:4px 0 24px}.inline .idet{position:static;min-height:0;padding:20px}.idet dl{grid-template-columns:1fr}.idet dt{border-bottom:0;padding-bottom:0}}
+</style>
+
+<style>
+/* philosophy */
+#story{background:var(--ink);color:var(--bg)}
+#story .eyebrow{color:#9a9a96}
+#story h2{font-size:clamp(64px,13vw,200px);letter-spacing:-.065em;line-height:.88}
+#story h2 span{color:var(--blue)}
+.phil{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);margin-top:72px}
+.phil p{font-size:clamp(19px,1.8vw,24px);line-height:1.45;letter-spacing:-.01em;color:#d9d9d4}
+.phil p+p{margin-top:20px}
+.nos{list-style:none;margin:0;padding:0;border-top:1px solid #333}
+.nos li{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid #333;font-size:clamp(18px,1.6vw,21px);letter-spacing:-.015em}
+.nos li span{color:#8a8a86;font-size:14px;letter-spacing:0;text-align:right}
+.count{margin-top:72px;display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;border-top:1px solid #333;padding-top:28px}
+.count b{font-size:clamp(80px,12vw,170px);font-weight:780;letter-spacing:-.07em;line-height:.85;color:var(--blue)}
+.count span{font-size:clamp(20px,2vw,28px);letter-spacing:-.02em;max-width:22ch}
+#story .note{color:#8a8a86}
+@media(max-width:760px){.phil{grid-template-columns:1fr}}
+</style>
+
+<style>
+/* occasions */
+.occ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--ink)}
+.occ article{padding:32px 28px 40px 0;border-bottom:1px solid var(--rule);position:relative;transition:background .35s}
+.occ article:not(:nth-child(3n)){border-right:1px solid var(--rule)}
+.occ article:not(:nth-child(3n+1)){padding-left:28px}
+.occ article:hover{background:rgba(166,207,240,.28)}
+.occ .ix{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.occ h3{font-size:clamp(26px,2.6vw,36px);letter-spacing:-.04em;line-height:1.05;margin-top:56px;font-weight:700}
+.occ p{color:var(--mute);margin-top:12px;max-width:34ch}
+.occ .dot{position:absolute;top:30px;right:28px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+@media(max-width:900px){.occ{grid-template-columns:repeat(2,minmax(0,1fr))}.occ article{border-right:0!important;padding-left:0!important}.occ article:nth-child(odd){border-right:1px solid var(--rule)!important;padding-right:24px}.occ article:nth-child(even){padding-left:24px!important}}
+@media(max-width:560px){.occ{grid-template-columns:1fr}.occ article{border-right:0!important;padding:28px 0!important}.occ h3{margin-top:28px}}
+</style>
+
+<style>
+/* product */
+#product{background:#EEF5FB;border-top:1px solid var(--rule)}
+.prod{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:start}
+.packbox{position:sticky;top:88px;height:min(78vh,680px);min-height:420px}
+.packbox .ctrls{bottom:0}
+.pname{font-size:clamp(34px,4vw,54px);letter-spacing:-.045em;line-height:1;font-weight:750}
+.pname span{color:var(--mute);font-weight:500}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:28px 0 0;padding:0;border:0}
+.packs legend{font-size:13px;color:var(--mute);padding:0;margin-bottom:10px}
+.pk{position:relative;display:flex;flex-direction:column;gap:2px;padding:14px 14px 12px;min-height:112px;background:rgba(255,255,255,.75);border:1px solid rgba(17,17,17,.16);border-radius:2px;cursor:pointer;transition:background .2s,border-color .2s}
+.pk:hover{border-color:rgba(17,17,17,.45)}
+.pk input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.pk:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.pk.on{background:var(--blue);border-color:var(--ink)}
+.pk .q{font-weight:650;font-size:16px;letter-spacing:-.01em}
+.pk .p{font-size:22px;font-weight:750;letter-spacing:-.035em;margin-top:auto;padding-top:14px;font-variant-numeric:tabular-nums}
+.pk .u{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pk.on .u{color:#1f3b52}
+.pk .bv{font-size:12px;color:var(--mute);margin-top:4px;letter-spacing:.01em}
+.pk.on .bv{color:#1f3b52}
+.sum{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 20px;margin-top:22px;padding:20px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.sum b{font-size:clamp(40px,5vw,52px);letter-spacing:-.045em;font-weight:750;line-height:1;font-variant-numeric:tabular-nums}
+.sum div{display:grid;gap:2px;padding-bottom:3px}
+.sum .l1{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
+.sum .l2{font-size:13px;color:var(--mute)}
+.specs{margin-top:44px}
+.specs h3{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 4px}
+.spec{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
+.spec li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+.spec li span{color:var(--mute);text-align:right}
+form.wl{margin-top:28px;display:grid;gap:12px}
+.pick{font-size:14px;color:var(--mute)}.pick b{color:var(--ink);font-weight:600}
+.fld label{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.fld input,.fld select{width:100%;min-height:50px;padding:0 14px;font-size:16px;border:1px solid rgba(17,17,17,.3);border-radius:2px;background:#fff}
+.fld input:focus,.fld select:focus{outline:2px solid var(--ink);outline-offset:0;border-color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);cursor:pointer;padding:6px 0}
+.chk input{width:20px;height:20px;margin:1px 0 0;accent-color:#111;flex:none}
+.err{color:#b3261e;font-size:14px;min-height:20px}
+.dibs{font-size:15px;font-weight:600;letter-spacing:-.01em;text-align:center}
+.btn[disabled]{opacity:.55;cursor:wait}
+.ok{border:1px solid var(--ink);background:#fff;padding:28px;margin-top:28px}
+.ok h3{font-size:30px;letter-spacing:-.035em;font-weight:750}
+.ok p{color:var(--mute);margin-top:8px}
+@media(max-width:900px){.prod{grid-template-columns:1fr}.packbox{position:relative;top:auto;height:58vh;min-height:380px}}
+@media(max-width:560px){.two{grid-template-columns:1fr}.packs{gap:8px}.pk{padding:12px 10px 10px;min-height:104px}.pk .q{font-size:14px}.pk .p{font-size:19px}.pk .u,.pk .bv{font-size:12px}.sum{flex-direction:column;align-items:flex-start}}
+</style>
+
+<style>
+/* footer */
+footer{background:var(--blue);padding:clamp(64px,9vw,120px) 0 28px}
+.fbig{font-size:clamp(96px,22vw,340px);font-weight:800;letter-spacing:-.07em;line-height:.8;padding-bottom:.2em}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:24px;margin-top:48px;border-top:1px solid rgba(17,17,17,.3);padding-top:28px}
+.fgrid h4{margin:0 0 12px;font-size:13px;font-weight:500;color:#24435c}
+.fgrid a{display:block;text-decoration:none;padding:6px 0;font-size:16px;overflow-wrap:anywhere}
+.fgrid a:hover{text-decoration:underline}
+.fgrid .soon{color:#3b5a73;font-size:13px;margin-left:6px}
+.tag2{font-size:clamp(22px,2.4vw,32px);letter-spacing:-.03em;font-weight:650}
+.legal{margin-top:56px;font-size:13px;color:#24435c;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.legal p{max-width:80ch}
+@media(max-width:700px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child,.fgrid>div:last-child{grid-column:1/-1}}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}
+</script>
+
+<!-- ============ 3D: geometry, materials and label art, all generated in code ============ -->
+<script type="module" id="three-engine">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const BLUE = '#A6CFF0', INK = '#111111', AL = '#C4C4C4';
+const FONT = '"Inter Variable", Inter, "Helvetica Neue", Helvetica, Arial, sans-serif';
+const F = (w, px) => `${w} ${Math.round(px)}px ${FONT}`;
+const MOBILE = matchMedia('(max-width: 760px)').matches || (navigator.deviceMemory && navigator.deviceMemory <= 4);
+
+const fontsReady = (async () => {
+  try {
+    await Promise.race([
+      Promise.all([document.fonts.load(F(800, 80)), document.fonts.load(F(500, 40)), document.fonts.load(F(400, 40))]),
+      new Promise(r => setTimeout(r, 2500))
+    ]);
+  } catch (e) {}
+})();
+
+/* ---------- 2D drawing helpers ---------- */
+function track(ctx, text, x, y, sp, align = 'center') {
+  // letter-spaced text that works with or without ctx.letterSpacing
+  const chars = [...text];
+  const widths = chars.map(c => ctx.measureText(c).width);
+  const total = widths.reduce((a, b) => a + b, 0) + sp * (chars.length - 1);
+  let cx = align === 'center' ? x - total / 2 : align === 'right' ? x - total : x;
+  const prev = ctx.textAlign; ctx.textAlign = 'left';
+  chars.forEach((c, i) => { ctx.fillText(c, cx, y); cx += widths[i] + sp; });
+  ctx.textAlign = prev; return total;
+}
+function wrap(ctx, text, x, y, maxW, lh) {
+  const words = text.split(' '); let line = '';
+  for (const w of words) {
+    const t = line ? line + ' ' + w : w;
+    if (ctx.measureText(t).width > maxW && line) { ctx.fillText(line, x, y); y += lh; line = w; } else line = t;
+  }
+  if (line) { ctx.fillText(line, x, y); y += lh; }
+  return y;
+}
+function fit(ctx, text, weight, maxPx, maxW) {
+  ctx.font = F(weight, 100); const w = ctx.measureText(text).width;
+  return Math.min(maxPx, 100 * maxW / w);
+}
+function rule(ctx, x0, x1, y, w = 2) { ctx.fillRect(x0, y - w / 2, x1 - x0, w); }
+function rng(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+function qrPlaceholder(ctx, x, y, size, label = true) {
+  const n = 25, m = size / n, r = rng(1234);
+  ctx.fillStyle = '#fff'; ctx.fillRect(x - m * 1.5, y - m * 1.5, size + m * 3, size + m * 3);
+  ctx.fillStyle = INK;
+  const finder = (fx, fy) => { ctx.fillRect(x + fx * m, y + fy * m, 7 * m, 7 * m); ctx.fillStyle = '#fff'; ctx.fillRect(x + (fx + 1) * m, y + (fy + 1) * m, 5 * m, 5 * m); ctx.fillStyle = INK; ctx.fillRect(x + (fx + 2) * m, y + (fy + 2) * m, 3 * m, 3 * m); };
+  for (let i = 0; i < n; i++) for (let j = 0; j < n; j++) {
+    const inF = (i < 8 && j < 8) || (i > 16 && j < 8) || (i < 8 && j > 16);
+    if (!inF && r() > 0.52) ctx.fillRect(x + i * m, y + j * m, m + 0.5, m + 0.5);
+  }
+  finder(0, 0); finder(18, 0); finder(0, 18);
+  if (label) { // honest placeholder mark across the middle
+    ctx.fillStyle = '#fff'; ctx.fillRect(x + size * 0.12, y + size * 0.42, size * 0.76, size * 0.16);
+    ctx.fillStyle = INK; ctx.font = F(700, size * 0.075); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('PLACEHOLDER', x + size / 2, y + size / 2 + size * 0.005); ctx.textBaseline = 'alphabetic';
+  }
+}
+
+const COPY = {
+  statement: "We believe recovery should be simple. Every ingredient has a purpose, and you deserve to know exactly what you're putting into your body.",
+  ingredients: 'Filtered water, sea salt, potassium citrate, magnesium citrate, natural blue raspberry flavor, ginger extract, citric acid, monk fruit extract.'
+};
+
+/* ---------- can label: one wrap-around texture ----------
+   u=0.75 faces the camera (front), u=0.25 is the back, u=0.5 the left side, u=0/1 the right side seam. */
+function drawCanLabel(W) {
+  const H = Math.round(W * 0.78), S = W / 4096;
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  const x = c.getContext('2d');
+  x.fillStyle = BLUE; x.fillRect(0, 0, W, H);
+  // faint print grain so the matte reads as ink on metal, not flat CSS
+  const g = rng(7); x.fillStyle = 'rgba(255,255,255,0.035)';
+  for (let i = 0; i < 9000 * S * S * 4; i++) x.fillRect(g() * W, g() * H, 2 * S, 2 * S);
+  x.fillStyle = INK; x.textBaseline = 'alphabetic';
+
+  // FRONT: logo, slogan, flavor, and the legally needed identity + net contents. Nothing else.
+  const fx = 0.75 * W;
+  const lp = fit(x, 'hung.', 800, 640 * S, 0.3 * W);
+  x.font = F(800, lp); x.textAlign = 'center';
+  try { x.letterSpacing = `${-0.045 * lp}px`; } catch (e) {}
+  x.fillText('hung.', fx + 0.02 * lp, 0.5 * H);
+  try { x.letterSpacing = '0px'; } catch (e) {}
+  x.font = F(450, 66 * S); x.fillText('holy sh*t, i’m hung.', fx, 0.575 * H);
+  x.font = F(550, 70 * S); x.fillText('blue raspberry', fx, 0.86 * H);
+  x.font = F(500, 38 * S); track(x, 'ELECTROLYTE DRINK  ·  12 FL OZ (355 mL)', fx, 0.925 * H, 7 * S);
+
+  // BACK: headline, ingredients, the numbers. Short and airy.
+  const bx = 0.25 * W, cw = 0.24 * W, lx = bx - cw / 2;
+  x.textAlign = 'left';
+  const np = fit(x, 'nothing to hide.', 800, 120 * S, cw);
+  x.font = F(800, np); x.fillText('nothing to hide.', lx, 0.24 * H);
+  let y = 0.33 * H;
+  x.font = F(600, 38 * S); track(x, 'INGREDIENTS', lx, y, 8 * S, 'left'); y += 0.045 * H;
+  x.font = F(400, 46 * S); y = wrap(x, COPY.ingredients.toLowerCase(), lx, y, cw, 64 * S);
+  y += 0.04 * H;
+  [['sodium', '400 mg'], ['potassium', '200 mg'], ['magnesium', '40 mg']].forEach(([a, b]) => {
+    rule(x, lx, lx + cw, y - 0.032 * H, 1.5 * S);
+    x.font = F(450, 48 * S); x.textAlign = 'left'; x.fillText(a, lx, y);
+    x.font = F(650, 48 * S); x.textAlign = 'right'; x.fillText(b, lx + cw, y);
+    y += 0.05 * H;
+  });
+  rule(x, lx, lx + cw, y - 0.032 * H, 1.5 * S);
+  x.textAlign = 'left'; x.font = F(450, 42 * S); x.fillText('0 g sugar  ·  0 mg caffeine', lx, y + 0.01 * H);
+  x.font = F(400, 30 * S); x.fillStyle = 'rgba(17,17,17,0.7)';
+  x.fillText('Proposed formulation. Not a final Nutrition Facts panel.', lx, 0.9 * H);
+  x.fillStyle = INK;
+
+  // LEFT SIDE (u = 0.5): just the QR placeholder. The right side stays empty on purpose.
+  const sx = 0.5 * W, q = 0.06 * W;
+  qrPlaceholder(x, sx - q / 2, 0.44 * H, q);
+  x.fillStyle = INK; x.textAlign = 'center'; x.font = F(500, 32 * S);
+  x.fillText('scan for every ingredient', sx, 0.44 * H + q + 0.05 * H);
+  return c;
+}
+
+/* ---------- condensation: procedural normal + roughness tiles ---------- */
+function drawDroplets(size = 1024, count = 1500) {
+  const nC = document.createElement('canvas'), rC = document.createElement('canvas');
+  nC.width = nC.height = rC.width = rC.height = size;
+  const nI = nC.getContext('2d').createImageData(size, size), rI = rC.getContext('2d').createImageData(size, size);
+  const nd = nI.data, rd = rI.data;
+  for (let i = 0; i < nd.length; i += 4) { nd[i] = 128; nd[i + 1] = 128; nd[i + 2] = 255; nd[i + 3] = 255; rd[i] = rd[i + 1] = rd[i + 2] = 255; rd[i + 3] = 255; }
+  const r = rng(42);
+  for (let k = 0; k < count; k++) {
+    const big = r() < 0.08;
+    const rad = big ? 14 + r() * 16 : 3 + r() * 8;
+    const rx = rad, ry = rad * (big ? 1.25 + r() * 0.3 : 1 + r() * 0.15);
+    const cx = r() * size, cy = r() * size;
+    for (let py = -Math.ceil(ry); py <= ry; py++) for (let px = -Math.ceil(rx); px <= rx; px++) {
+      const dx = px / rx, dy = py / ry, d2 = dx * dx + dy * dy; if (d2 > 1) continue;
+      const X = ((Math.round(cx + px) % size) + size) % size, Y = ((Math.round(cy + py) % size) + size) % size;
+      const i = (Y * size + X) * 4, nz = Math.sqrt(1 - d2);
+      nd[i] = (dx * 0.5 + 0.5) * 255; nd[i + 1] = (-dy * 0.5 + 0.5) * 255; nd[i + 2] = (nz * 0.5 + 0.5) * 255;
+      const v = d2 > 0.82 ? 120 : 34; rd[i] = rd[i + 1] = rd[i + 2] = Math.min(rd[i + 1], v);
+    }
+  }
+  nC.getContext('2d').putImageData(nI, 0, 0); rC.getContext('2d').putImageData(rI, 0, 0);
+  return { normal: nC, rough: rC };
+}
+function brushed(size = 512) {
+  const c = document.createElement('canvas'); c.width = c.height = size; const x = c.getContext('2d');
+  x.fillStyle = '#9a9a9a'; x.fillRect(0, 0, size, size); const r = rng(3);
+  for (let i = 0; i < 2400; i++) { const v = 120 + r() * 100 | 0; x.fillStyle = `rgba(${v},${v},${v},0.35)`; x.fillRect(0, r() * size, size, 1); }
+  return c;
+}
+
+/* ---------- textures cached per renderer ---------- */
+let LABEL_CANVAS = null, DROPS = null, BRUSH = null;
+function tex(renderer, canvas, { repeat, color = true } = {}) {
+  const t = new THREE.CanvasTexture(canvas);
+  if (color) t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  if (repeat) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...repeat); }
+  return t;
+}
+
+/* ---------- the can (1 unit = 28.5 mm; slim 355 mL ≈ 57 mm × 157 mm) ---------- */
+function buildCan(renderer) {
+  LABEL_CANVAS ||= drawCanLabel(MOBILE ? 2048 : 4096);
+  DROPS ||= drawDroplets(MOBILE ? 512 : 1024, MOBILE ? 420 : 1100);
+  BRUSH ||= brushed();
+  const grp = new THREE.Group();
+  const drops = { normal: tex(renderer, DROPS.normal, { repeat: [4, 3], color: false }), rough: tex(renderer, DROPS.rough, { repeat: [4, 3], color: false }) };
+  const body = new THREE.MeshPhysicalMaterial({
+    map: tex(renderer, LABEL_CANVAS), roughness: 0.62, metalness: 0.08,
+    clearcoat: 0.08, clearcoatRoughness: 0.6, normalMap: drops.normal, normalScale: new THREE.Vector2(0.38, 0.38), roughnessMap: drops.rough
+  });
+  const metal = new THREE.MeshStandardMaterial({ color: AL, metalness: 1, roughness: 0.3, roughnessMap: tex(renderer, BRUSH, { color: false }), side: THREE.DoubleSide });
+  const seg = MOBILE ? 96 : 160;
+  const cyl = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 4.7, seg, 1, true, Math.PI / 2), body);
+  cyl.position.y = -0.1; cyl.castShadow = true; grp.add(cyl);
+  const V = (a, b) => new THREE.Vector2(a, b);
+  const bottom = [V(0, -2.5), V(0.45, -2.55), V(0.7, -2.68), V(0.79, -2.75), V(0.86, -2.745), V(0.93, -2.68), V(0.985, -2.56), V(1.0, -2.45)];
+  const top = [V(1.0, 2.25), V(0.995, 2.38), V(0.965, 2.52), V(0.92, 2.63), V(0.895, 2.7), V(0.9, 2.745), V(0.905, 2.78), V(0.885, 2.8), V(0.86, 2.785), V(0.85, 2.74), V(0.84, 2.7)];
+  [bottom, top].forEach(p => { const m = new THREE.Mesh(new THREE.LatheGeometry(p, seg), metal); m.castShadow = true; grp.add(m); });
+  const lid = new THREE.Mesh(new THREE.CircleGeometry(0.84, seg), metal); lid.rotation.x = -Math.PI / 2; lid.position.y = 2.7; grp.add(lid);
+  // score line + tab
+  const score = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.008, 6, 40), metal); score.rotation.x = -Math.PI / 2; score.scale.set(1.25, 1, 1); score.position.set(0, 2.704, 0.38); grp.add(score);
+  const s = new THREE.Shape(); const rr = (sh, w, h, r) => { sh.moveTo(-w / 2 + r, -h / 2); sh.lineTo(w / 2 - r, -h / 2); sh.quadraticCurveTo(w / 2, -h / 2, w / 2, -h / 2 + r); sh.lineTo(w / 2, h / 2 - r); sh.quadraticCurveTo(w / 2, h / 2, w / 2 - r, h / 2); sh.lineTo(-w / 2 + r, h / 2); sh.quadraticCurveTo(-w / 2, h / 2, -w / 2, h / 2 - r); sh.lineTo(-w / 2, -h / 2 + r); sh.quadraticCurveTo(-w / 2, -h / 2, -w / 2 + r, -h / 2); };
+  rr(s, 0.36, 0.62, 0.16); const hole = new THREE.Path(); hole.absellipse(0, -0.13, 0.11, 0.09, 0, Math.PI * 2, true); s.holes.push(hole);
+  const tab = new THREE.Mesh(new THREE.ExtrudeGeometry(s, { depth: 0.02, bevelEnabled: true, bevelSize: 0.01, bevelThickness: 0.008, bevelSegments: 2 }), metal);
+  tab.rotation.x = -Math.PI / 2; tab.position.set(0, 2.715, -0.06); grp.add(tab);
+  const rivet = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.055, 0.03, 20), metal); rivet.position.set(0, 2.74, 0.06); grp.add(rivet);
+  grp.userData.body = body; grp.userData.drops = drops;
+  return grp;
+}
+
+/* ---------- 12-pack carton ---------- */
+function drawPackFace(kind, W, Hh, n = 12) {
+  const c = document.createElement('canvas'); c.width = W; c.height = Hh; const x = c.getContext('2d'); const S = W / 2048;
+  x.fillStyle = BLUE; x.fillRect(0, 0, W, Hh); x.fillStyle = INK; x.textBaseline = 'alphabetic';
+  const m = 120 * S;
+  if (kind === 'front') {
+    x.font = F(600, 44 * S); track(x, 'ELECTROLYTE DRINK', m, m + 20 * S, 12 * S, 'left'); track(x, n + ' CANS', W - m, m + 20 * S, 12 * S, 'right');
+    const lp = fit(x, 'hung.', 800, 640 * S, W * 0.7); x.font = F(800, lp); x.textAlign = 'left';
+    try { x.letterSpacing = `${-0.045 * lp}px`; } catch (e) {}
+    x.fillText('hung.', m - 0.04 * lp, Hh * 0.56); try { x.letterSpacing = '0px'; } catch (e) {}
+    x.font = F(450, 64 * S); x.fillText('holy sh*t, i’m hung.', m, Hh * 0.66);
+    rule(x, m, W - m, Hh * 0.76, 3 * S);
+    x.font = F(650, 60 * S); x.fillText('blue raspberry', m, Hh * 0.84);
+    x.font = F(500, 40 * S); x.fillText('400 mg sodium · 200 mg potassium · 40 mg magnesium', m, Hh * 0.9);
+    x.textAlign = 'right'; x.font = F(800, 48 * S); track(x, 'ZERO SUGAR', W - m, Hh * 0.84, 10 * S, 'right');
+    x.font = F(500, 40 * S); x.fillText(n + ' × 12 FL OZ (355 mL) CANS', W - m, Hh * 0.9);
+  } else if (kind === 'back') {
+    const lp = fit(x, 'nothing to hide.', 800, 150 * S, W * 0.6); x.font = F(800, lp); x.textAlign = 'left'; x.fillText('nothing to hide.', m, Hh * 0.24);
+    x.font = F(400, 50 * S); wrap(x, COPY.statement, m, Hh * 0.35, W * 0.55, 70 * S);
+    const q = 330 * S; qrPlaceholder(x, W - m - q, Hh * 0.18, q);
+    x.fillStyle = INK; x.font = F(500, 34 * S); x.textAlign = 'center'; x.fillText('Full ingredient story', W - m - q / 2, Hh * 0.18 + q + 70 * S);
+    x.textAlign = 'left'; rule(x, m, W - m, Hh * 0.72, 3 * S);
+    x.font = F(400, 32 * S); wrap(x, 'Proposed formulation and packaging concept. Final Nutrition Facts, ingredient amounts and barcode pending verification by a qualified beverage formulation specialist.', m, Hh * 0.8, W - 2 * m, 46 * S);
+  } else if (kind === 'side1') {
+    x.font = F(700, 44 * S); track(x, 'EIGHT PROPOSED INGREDIENTS', m, m + 30 * S, 10 * S, 'left');
+    const items = ['Filtered water', 'Sea salt', 'Potassium citrate', 'Magnesium citrate', 'Natural blue raspberry flavor', 'Ginger extract', 'Citric acid', 'Monk fruit extract'];
+    items.forEach((t, i) => { const y = m + 160 * S + i * 128 * S; x.font = F(500, 34 * S); x.textAlign = 'left'; x.fillText(String(i + 1).padStart(2, '0'), m, y); x.font = F(600, 64 * S); x.fillText(t, m + 110 * S, y); rule(x, m, W - m, y + 40 * S, 1.5 * S); });
+  } else if (kind === 'side2') {
+    x.save(); x.translate(W / 2, Hh / 2); x.rotate(-Math.PI / 2); x.textAlign = 'center';
+    const lp = fit(x, 'hung.', 800, 560 * S, Hh * 0.8); x.font = F(800, lp); x.fillText('hung.', 0, lp * 0.18); x.restore();
+    x.textAlign = 'center'; x.font = F(500, 48 * S); x.fillText('holy sh*t, i’m hung.', W / 2, Hh - m);
+  } else if (kind === 'top') {
+    x.fillStyle = '#8fbde3';
+    [[0.27, 0.5], [0.73, 0.5]].forEach(([u, v]) => { const w = 380 * S, h = 120 * S, X = u * W - w / 2, Y = v * Hh - h / 2; x.beginPath(); x.roundRect(X, Y, w, h, h / 2); x.fill(); });
+    x.fillStyle = INK; x.textAlign = 'center';
+    const lp = fit(x, 'hung.', 800, 300 * S, W * 0.32); x.font = F(800, lp); x.fillText('hung.', W / 2, Hh * 0.28);
+    x.font = F(500, 50 * S); x.fillText('nothing to hide.', W / 2, Hh * 0.82);
+    x.setLineDash([22 * S, 16 * S]); x.lineWidth = 3 * S; x.strokeStyle = INK; x.beginPath(); x.moveTo(m, Hh * 0.68); x.lineTo(W - m, Hh * 0.68); x.stroke();
+    x.font = F(500, 30 * S); x.fillText('TEAR HERE', W / 2, Hh * 0.66);
+  }
+  return c;
+}
+function buildCarton(renderer, n) {
+  const Wd = n === 12 ? 8.2 : 6.2, Hd = 5.9, Dd = n === 12 ? 6.2 : 4.2, R = MOBILE ? 1024 : 2048;
+  const px = (w, h) => [R, Math.round(R * h / w)];
+  const mat = k => new THREE.MeshPhysicalMaterial({ map: tex(renderer, drawPackFace(k, ...(k === 'top' ? px(Wd, Dd) : k.startsWith('side') ? px(Dd, Hd) : px(Wd, Hd)), n)), roughness: 0.78, clearcoat: 0.15, clearcoatRoughness: 0.5 });
+  const plain = new THREE.MeshPhysicalMaterial({ color: BLUE, roughness: 0.8 });
+  const box = new THREE.Mesh(new THREE.BoxGeometry(Wd, Hd, Dd), [mat('side1'), mat('side2'), mat('top'), plain, mat('front'), mat('back')]);
+  box.castShadow = true; box.position.y = -2.75 + Hd / 2;
+  return box;
+}
+function buildPack(renderer) {
+  const grp = new THREE.Group();
+  const b12 = buildCarton(renderer, 12), b6 = buildCarton(renderer, 6), can = buildCan(renderer);
+  grp.add(b12, b6, can);
+  Object.assign(grp.userData, { b12, b6, can, cans: [can] });
+  return grp;
+}
+// what the product stage shows for each pack size
+const PACK_LAYOUT = {
+  1: { box: null, can: [0, 0, 0, 0], cs: [3.4, 3.4, 0, 0], home: { r: 17, theta: -0.25, phi: Math.PI / 2 - 0.1, target: [0, 0.05, 0] }, min: 7.5, max: 28, label: 'a single hung. can' },
+  6: { box: 'b6', can: [4.7, 0, 1.5, -0.45], cs: [10.5, 8, 0.9, 0.3], home: { r: 20, theta: -0.55, phi: 1.12, target: [0.9, -0.2, 0.5] }, min: 11, max: 40, label: 'the hung. 6-pack carton beside a single can' },
+  12: { box: 'b12', can: [6.2, 0, 2.6, -0.45], cs: [13, 10, 0.8, 0.3], home: { r: 23, theta: -0.55, phi: 1.12, target: [1.2, 0, 0.6] }, min: 12, max: 44, label: 'the hung. 12-pack carton beside a single can' }
+};
+
+/* ---------- viewer ---------- */
+function contactShadow() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+  const g = x.createRadialGradient(128, 128, 0, 128, 128, 128); g.addColorStop(0, 'rgba(0,0,0,0.55)'); g.addColorStop(0.45, 'rgba(0,0,0,0.18)'); g.addColorStop(1, 'rgba(0,0,0,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 256, 256); return new THREE.CanvasTexture(c);
+}
+const ease = t => t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
+
+async function createViewer(el, kind = 'can', opts = {}) {
+  await fontsReady;
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, MOBILE ? 1.75 : 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.0;
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  el.appendChild(renderer.domElement);
+  renderer.domElement.setAttribute('role', 'img');
+  renderer.domElement.setAttribute('aria-label', kind === 'can' ? 'Interactive 3D model of the hung. Blue Raspberry can. Drag to rotate.' : 'Interactive 3D model of the hung. 12-pack carton beside a single can.');
+
+  const scene = new THREE.Scene();
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 0.85;
+  const camera = new THREE.PerspectiveCamera(kind === 'can' ? 28 : 30, 1, 0.1, 200);
+  const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(-3, 18, 6); key.castShadow = true;
+  key.shadow.mapSize.set(MOBILE ? 1024 : 2048, MOBILE ? 1024 : 2048); key.shadow.radius = 6; key.shadow.bias = -0.0004;
+  Object.assign(key.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, near: 1, far: 40 });
+  scene.add(key, new THREE.HemisphereLight(0xffffff, 0xdfe9f2, 0.7));
+  const rim = new THREE.DirectionalLight(0xdbeeff, 1.1); rim.position.set(8, 4, -8); scene.add(rim);
+
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.ShadowMaterial({ opacity: 0.07 }));
+  ground.rotation.x = -Math.PI / 2; ground.position.y = -2.752; ground.receiveShadow = true; scene.add(ground);
+  const cs = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: contactShadow(), transparent: true, depthWrite: false }));
+  cs.rotation.x = -Math.PI / 2; cs.position.y = -2.748; scene.add(cs);
+
+  const obj = kind === 'can' ? buildCan(renderer) : buildPack(renderer);
+  scene.add(obj);
+  const cans = kind === 'can' ? [obj] : obj.userData.cans;
+  const mkHome = h => ({ ...h, target: new THREE.Vector3(...h.target) });
+  let qty = PACK_LAYOUT[opts.qty] ? opts.qty : 12;
+  function applyLayout(q) {
+    const L = PACK_LAYOUT[q], u = obj.userData;
+    u.b12.visible = L.box === 'b12'; u.b6.visible = L.box === 'b6';
+    u.can.position.set(L.can[0], L.can[1], L.can[2]); u.can.rotation.y = L.can[3];
+    cs.scale.set(L.cs[0], L.cs[1], 1); cs.position.x = L.cs[2]; cs.position.z = L.cs[3];
+    renderer.domElement.setAttribute('aria-label', 'Interactive 3D model of ' + L.label + '. Drag to rotate.');
+  }
+  if (kind === 'can') cs.scale.set(3.4, 3.4, 1); else applyLayout(qty);
+  let home = kind === 'can'
+    ? { r: 16.5, theta: 0, phi: Math.PI / 2 - 0.06, target: new THREE.Vector3(0, 0.05, 0) }
+    : mkHome(PACK_LAYOUT[qty].home);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.target.copy(home.target); controls.enableDamping = true; controls.dampingFactor = 0.08; controls.enablePan = false;
+  controls.minDistance = kind === 'can' ? 7.5 : PACK_LAYOUT[qty].min; controls.maxDistance = kind === 'can' ? 24 : PACK_LAYOUT[qty].max;
+  controls.minPolarAngle = 0.25; controls.maxPolarAngle = Math.PI / 2 + 0.02;
+  controls.autoRotate = true; controls.autoRotateSpeed = kind === 'can' ? 1.4 : 0.8; controls.rotateSpeed = 0.7;
+  const sph = new THREE.Spherical(home.r, home.phi, home.theta);
+  camera.position.setFromSpherical(sph).add(home.target); controls.update();
+
+  // wheel zoom only with ctrl/cmd (and trackpad pinch), so the page still scrolls
+  const wheelGate = e => { if (!e.ctrlKey && !e.metaKey) e.stopImmediatePropagation(); };
+  el.addEventListener('wheel', wheelGate, { capture: true });
+
+  let lastTouch = performance.now() - 10000, tween = null, autoOn = true;
+  controls.addEventListener('start', () => { lastTouch = performance.now(); controls.autoRotate = false; tween = null; });
+  controls.addEventListener('end', () => { lastTouch = performance.now(); });
+
+  function go({ theta, phi, r, target }, ms = 1000) {
+    const off = camera.position.clone().sub(controls.target); const s = new THREE.Spherical().setFromVector3(off);
+    let dT = theta === undefined ? 0 : ((theta - s.theta + Math.PI) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI) - Math.PI;
+    tween = { t0: performance.now(), ms, from: { th: s.theta, ph: s.phi, r: s.radius }, d: { th: dT, ph: (phi ?? s.phi) - s.phi, r: (r ?? s.radius) - s.radius }, tf: controls.target.clone(), tt: target ? target.clone() : null };
+    controls.autoRotate = false; lastTouch = performance.now() + ms;
+  }
+
+  const ro = new ResizeObserver(() => { const w = el.clientWidth, h = el.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h;
+    // keep the whole object in frame on narrow screens
+    camera.fov = (kind === 'can' ? 28 : 30) * Math.max(1, (kind === 'can' ? 0.62 : 1.25) / camera.aspect); camera.updateProjectionMatrix(); });
+  ro.observe(el);
+
+  let visible = true, raf = 0, dead = false;
+  const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible) loop(); }, { rootMargin: '100px' });
+  io.observe(el);
+  function loop() {
+    if (dead || raf) return;
+    raf = requestAnimationFrame(t => {
+      raf = 0; if (!visible || document.hidden) return;
+      if (tween) {
+        const k = Math.min(1, (t - tween.t0) / tween.ms), e = ease(k), f = tween.from, d = tween.d;
+        if (tween.tt) controls.target.lerpVectors(tween.tf, tween.tt, e);
+        sph.set(f.r + d.r * e, f.ph + d.ph * e, f.th + d.th * e);
+        camera.position.setFromSpherical(sph).add(controls.target);
+        if (k >= 1) tween = null;
+      } else if (autoOn && !controls.autoRotate && performance.now() - lastTouch > 3500) controls.autoRotate = true;
+      controls.update(); renderer.render(scene, camera); loop();
+    });
+  }
+  document.addEventListener('visibilitychange', loop);
+  loop();
+
+  return {
+    front: () => go({ theta: home.theta, phi: home.phi }),
+    back: () => go({ theta: home.theta + Math.PI, phi: home.phi }),
+    side: () => go({ theta: home.theta - Math.PI / 2, phi: home.phi }),
+    reset: () => { autoOn = true; go({ theta: home.theta, phi: home.phi, r: home.r, target: home.target }); },
+    setQty: q => {
+      if (kind === 'can' || !PACK_LAYOUT[q] || q === qty) return;
+      qty = q; applyLayout(q); const L = PACK_LAYOUT[q];
+      controls.minDistance = L.min; controls.maxDistance = L.max; home = mkHome(L.home);
+      go({ theta: home.theta, phi: home.phi, r: home.r, target: home.target }, 900);
+    },
+    zoom: f => { const r = camera.position.distanceTo(controls.target) * f; go({ r: Math.min(controls.maxDistance, Math.max(controls.minDistance, r)) }, 450); },
+    spin: on => { autoOn = on; controls.autoRotate = on; if (on) lastTouch = 0; },
+    condensation: on => cans.forEach(cn => { const b = cn.userData.body, d = cn.userData.drops; b.normalMap = on ? d.normal : null; b.roughnessMap = on ? d.rough : null; b.needsUpdate = true; }),
+    dispose: () => { dead = true; cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); el.removeEventListener('wheel', wheelGate, { capture: true }); controls.dispose(); renderer.dispose(); renderer.domElement.remove(); }
+  };
+}
+
+window.hung3D = { createViewer };
+window.dispatchEvent(new Event('hung3d-ready'));
+</script>
+
+<!-- ============ React app ============ -->
+<script type="module" id="app">
+{
+const { useState, useEffect, useRef, useCallback } = React;
+const html = htm.bind(React.createElement);
+
+/* ---------- content ---------- */
+const INGREDIENTS = [
+  { name: 'Filtered water', tag: 'Base', short: 'The foundation',
+    what: 'Water, filtered before blending.',
+    why: 'It is the hydration. Everything else on this list exists to make water work harder and taste better.',
+    purpose: 'Functional: the carrier for every other ingredient.',
+    qty: 'Makes up nearly all of the 355 mL can. Exact share set during formulation.',
+    sci: 'Water is the main component of the human body and the medium fluid balance depends on. Filtration method and water source will be specified with the manufacturing partner; we will publish them when confirmed.' },
+  { name: 'Sea salt', tag: 'Electrolyte', short: 'Sodium + chloride',
+    what: 'Salt from evaporated seawater: mostly sodium chloride.',
+    why: 'Our source of sodium, the electrolyte the body loses most in sweat, plus chloride.',
+    purpose: 'Functional: supports fluid and electrolyte balance.',
+    qty: 'Provides the 400 mg sodium target. Table salt is about 39% sodium by weight, so that is on the order of 1 g of salt; the exact amount depends on the salt chosen and lab testing.',
+    sci: 'Sodium is the main electrolyte in the fluid outside your cells and helps the body retain the fluid you drink. Chloride travels with it and also helps maintain fluid balance.' },
+  { name: 'Potassium citrate', tag: 'Electrolyte', short: 'Potassium',
+    what: 'The potassium salt of citric acid.',
+    why: 'Delivers potassium in a form that dissolves well and tastes milder than many alternatives.',
+    purpose: 'Functional: supports normal muscle function and fluid balance.',
+    qty: 'Provides the 200 mg potassium target. Ingredient weight to be set in formulation.',
+    sci: 'Potassium is the main electrolyte inside your cells and works with sodium to balance fluid. Citrate forms are widely used in beverages for solubility.' },
+  { name: 'Magnesium citrate', tag: 'Electrolyte', short: 'Magnesium',
+    what: 'The magnesium salt of citric acid.',
+    why: 'A soluble, beverage-friendly source of magnesium at a moderate dose.',
+    purpose: 'Functional: supports normal muscle and nerve function.',
+    qty: 'Provides the 40 mg magnesium target. Ingredient weight to be set in formulation.',
+    sci: 'Magnesium is involved in muscle and nerve function. Large supplemental doses of magnesium salts can upset digestion, which is one reason we target a moderate amount instead of a megadose.' },
+  { name: 'Natural blue raspberry flavor', tag: 'Flavor', short: 'Signature taste',
+    what: 'A natural flavor built to the blue raspberry profile.',
+    why: 'It is the reason you reach for a second can. And because the flavor needs no dye, the drink stays clear.',
+    purpose: 'Formulation: taste.',
+    qty: 'To be determined with the flavor supplier.',
+    sci: '"Natural flavor" is a defined term under FDA labeling rules (21 CFR 101.22). The bright blue of most blue raspberry drinks comes from added color, not the flavor. We use no added color. Supplier and composition will be disclosed once selected.' },
+  { name: 'Ginger extract', tag: 'Under evaluation', short: 'Botanical', ev: true,
+    what: 'An extract of ginger root (Zingiber officinale).',
+    why: 'Being evaluated for digestive comfort and for the warmth it adds to the flavor.',
+    purpose: 'Under evaluation: botanical, plus taste.',
+    qty: 'Not established. Inclusion and amount depend on testing.',
+    sci: 'Ginger has been studied for digestive comfort, with mixed results that depend on dose and context. We make no health claim for it. If testing does not justify its place, it comes off the list.' },
+  { name: 'Citric acid', tag: 'Formulation', short: 'Brightness + pH',
+    what: 'An acid found naturally in citrus fruit.',
+    why: 'Balances sweetness, sharpens the raspberry, and keeps the drink in the right acidity range.',
+    purpose: 'Formulation: flavor balance and pH control.',
+    qty: 'To be set by taste and pH targets in formulation.',
+    sci: 'Acidity shapes how sweet and fruity a drink tastes, and pH is a key variable in beverage processing. Final pH and processing method will be set with a formulation specialist.' },
+  { name: 'Monk fruit extract', tag: 'Sweetener', short: 'Zero sugar',
+    what: 'An extract of luo han guo (Siraitia grosvenorii), a small gourd.',
+    why: 'Sweetness without added sugar and without artificial sweeteners.',
+    purpose: 'Formulation: sweetness.',
+    qty: 'To be determined. Used in small amounts because it is many times sweeter than sugar.',
+    sci: 'Its sweetness comes from compounds called mogrosides. It contributes essentially no calories, which is how the can stays at 0 g added sugar.' }
+];
+const ELECTROLYTES = [
+  { n: 400, el: 'Sodium', dv: 17, body: 'The electrolyte you lose most in sweat. Sodium helps your body hold on to the water you drink instead of passing straight through it.' },
+  { n: 200, el: 'Potassium', dv: 4, body: 'Works alongside sodium to balance fluid inside and outside your cells, and supports normal muscle function.' },
+  { n: 40, el: 'Magnesium', dv: 10, body: 'Supports normal muscle and nerve function. A moderate dose on purpose: enough to count, not a megadose.' }
+];
+const OCCASIONS = [
+  ['Everyday hydration.', 'No occasion required. Zero sugar, zero caffeine, and a can you actually want on your desk.'],
+  ['After a workout.', 'Put back the fluid and sodium you sweat out, without the sugar of a classic sports drink.'],
+  ['Between classes.', 'Three-hour lectures, back-to-back meetings, the long walk across campus. Something cold that is not another iced coffee.'],
+  ['While traveling.', 'Cabin air is dry and travel days run long. One fits in the bag.'],
+  ['During festivals.', 'Long days, full sun, on your feet. Something cold between sets.'],
+  ['After a long day.', 'Not every recovery has a finish line. Sometimes it is the walk home.']
+];
+const NOS = [['No artificial colors', 'The drink is clear'], ['No artificial sweeteners', 'Monk fruit only'], ['No caffeine', '0 mg'], ['No proprietary blends', 'Every ingredient named'], ['No vitamin megadoses', 'None added'], ['No unnecessary ingredients', 'Eight, proposed'], ['No unsupported health claims', 'Ever']];
+
+/* ---------- hooks ---------- */
+function useInView(opts = { threshold: 0.25 }) {
+  const ref = useRef(null); const [seen, setSeen] = useState(false);
+  useEffect(() => { const el = ref.current; if (!el) return; const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setSeen(true); io.disconnect(); } }, opts); io.observe(el); return () => io.disconnect(); }, []);
+  return [ref, seen];
+}
+function Reveal({ children, as = 'div', className = '', delay = 0, ...rest }) {
+  const [ref, seen] = useInView({ threshold: 0.12 });
+  return html`<${as} ref=${ref} className=${`rv ${seen ? 'in' : ''} ${className}`} style=${{ transitionDelay: delay + 'ms' }} ...${rest}>${children}</${as}>`;
+}
+function Count({ to, start }) {
+  const [v, setV] = useState(0);
+  useEffect(() => {
+    if (!start) return; if (matchMedia('(prefers-reduced-motion: reduce)').matches) { setV(to); return; }
+    let raf, t0; const step = t => { t0 ??= t; const k = Math.min(1, (t - t0) / 1400); setV(Math.round(to * (1 - (1 - k) ** 3))); if (k < 1) raf = requestAnimationFrame(step); };
+    raf = requestAnimationFrame(step); return () => cancelAnimationFrame(raf);
+  }, [start, to]);
+  return v;
+}
+
+/* ---------- 3D stage ---------- */
+function useThree() {
+  const [ok, setOk] = useState(!!window.hung3D);
+  useEffect(() => { if (ok) return; const f = () => setOk(true); window.addEventListener('hung3d-ready', f); return () => window.removeEventListener('hung3d-ready', f); }, []);
+  return ok;
+}
+function Stage({ kind, qty }) {
+  const ref = useRef(null), api = useRef(null), ready3 = useThree(), qref = useRef(qty);
+  qref.current = qty;
+  useEffect(() => { api.current?.setQty?.(qty); }, [qty]);
+  const [state, setState] = useState('loading'); const [drops, setDrops] = useState(true); const [spin, setSpin] = useState(true);
+  useEffect(() => {
+    if (!ready3) return; let alive = true;
+    const test = document.createElement('canvas'); if (!(test.getContext('webgl2') || test.getContext('webgl'))) { setState('nogl'); return; }
+    window.hung3D.createViewer(ref.current, kind, { qty: qref.current }).then(v => { if (!alive) return v.dispose(); api.current = v; v.setQty?.(qref.current); setState('ready'); }).catch(e => { console.error(e); setState('nogl'); });
+    return () => { alive = false; api.current?.dispose(); };
+  }, [ready3]);
+  const call = (fn, ...a) => api.current?.[fn](...a);
+  return html`<div className="stage" ref=${ref}>
+      ${state === 'loading' && html`<div className="loading">Building the ${kind === 'can' ? 'can' : 'pack'} in 3D…</div>`}
+      ${state === 'nogl' && html`<div className="loading">3D needs WebGL, which this browser has turned off.</div>`}
+    </div>
+    ${state === 'ready' && html`<div className="ctrls" role="toolbar" aria-label="3D view controls">
+      <button onClick=${() => call('front')}>Front</button>
+      ${kind === 'can' && html`<button onClick=${() => call('side')}>Side</button>`}
+      <button onClick=${() => call('back')}>Back</button>
+      <button aria-label="Zoom in" onClick=${() => call('zoom', 0.75)}>+</button>
+      <button aria-label="Zoom out" onClick=${() => call('zoom', 1.33)}>−</button>
+      <button aria-pressed=${spin} onClick=${() => { call('spin', !spin); setSpin(!spin); }}>Spin</button>
+      ${kind === 'can' && html`<button aria-pressed=${drops} onClick=${() => { call('condensation', !drops); setDrops(!drops); }}>Cold</button>`}
+      <button onClick=${() => { call('reset'); setSpin(true); }}>Reset</button>
+    </div>`}`;
+}
+
+/* ---------- sections ---------- */
+function Nav() {
+  const [open, setOpen] = useState(false);
+  const links = [['#electrolytes', 'Electrolytes'], ['#ingredients', 'Ingredients'], ['#story', 'Our story'], ['#product', 'Shop']];
+  const close = () => setOpen(false);
+  return html`<div className="proto"><b>Concept prototype.</b> hung. is in development and not yet for sale. Formulation values are proposed targets.</div>
+  <nav className="top" aria-label="Main">
+    <div className="wrap">
+      <a className="logo" href="#top" aria-label="hung. home">hung.</a>
+      <div className="links">${links.map(([h, t]) => html`<a key=${h} href=${h}>${t}</a>`)}</div>
+      <a className="btn" href="#waitlist">join the waitlist</a>
+      <button className="menu" aria-expanded=${open} aria-controls="drawer" onClick=${() => setOpen(!open)}>${open ? 'Close' : 'Menu'}</button>
+    </div>
+    <div id="drawer" className=${`drawer wrap ${open ? 'open' : ''}`}>
+      ${links.map(([h, t]) => html`<a key=${h} href=${h} onClick=${close}>${t}</a>`)}
+      <a className="btn" href="#waitlist" onClick=${close}>join the waitlist</a>
+    </div>
+  </nav>`;
+}
+
+function Hero() {
+  return html`<header className="hero" id="top">
+    <div className="wrap">
+      <div>
+        <p className="kicker"><i></i>electrolyte drink · blue raspberry</p>
+        <h1>holy sh*t, i’m hung.</h1>
+        <p className="sub">Clean hydration. Essential electrolytes. Nothing to hide.</p>
+        <div className="cta"><a className="btn" href="#waitlist">join the waitlist</a><a className="btn ghost" href="#ingredients">see every ingredient</a></div>
+        <div className="facts"><span><b>400 mg</b> sodium</span><span><b>200 mg</b> potassium</span><span><b>40 mg</b> magnesium</span><span><b>0 g</b> sugar</span><span><b>0 mg</b> caffeine</span></div>
+      </div>
+      <div className="stagebox">
+        <p className="hint">Drag to turn · Pinch or ⌘/Ctrl + scroll to zoom</p>
+        <${Stage} kind="can" />
+      </div>
+    </div>
+  </header>`;
+}
+
+function Electrolytes() {
+  const [ref, seen] = useInView({ threshold: 0.3 });
+  return html`<section id="electrolytes"><div className="wrap">
+    <${Reveal}><p className="eyebrow">Per 12 fl oz can</p><h2>Three electrolytes.<br/>Dosed with intent.</h2>
+    <p className="lede">The minerals your body uses to manage fluid, in amounts that make sense for everyday drinking. No extras riding along.</p><//>
+    <div className="ely" ref=${ref}>
+      ${ELECTROLYTES.map((e, i) => html`<${Reveal} key=${e.el} delay=${i * 120}>
+        <div className="num"><${Count} to=${e.n} start=${seen} /><small>mg</small></div>
+        <h3>${e.el}</h3><p>${e.body}</p>
+        <div className="dv"><span><i style=${{ width: seen ? Math.max(e.dv, 2) * 4 + '%' : 0 }}></i></span>≈${e.dv}% DV</div>
+      <//>`)}
+    </div>
+    <p className="note">Proposed formulation targets, pending lab testing and verification. % Daily Value is approximate, based on FDA Daily Values of 2,300 mg sodium, 4,700 mg potassium and 420 mg magnesium, and shown for reference only. Bar length is scaled ×4 for legibility.</p>
+  </div></section>`;
+}
+
+function Detail({ it, i }) {
+  return html`<div className="idet fade" key=${i} aria-live="polite">
+    <p className="eyebrow">Ingredient ${String(i + 1).padStart(2, '0')} of 08</p>
+    <div className="big">${it.name}</div>
+    <span className=${`tag ${it.ev ? 'ev' : ''}`}>${it.tag}</span>
+    <dl>
+      <dt>What it is</dt><dd>${it.what}</dd>
+      <dt>Why it's here</dt><dd>${it.why}</dd>
+      <dt>Purpose</dt><dd>${it.purpose}</dd>
+      <dt>Quantity</dt><dd>${it.qty}</dd>
+      <dt>The science</dt><dd>${it.sci}</dd>
+    </dl>
+  </div>`;
+}
+function Ingredients() {
+  const [sel, setSel] = useState(1);
+  const onKey = (e, i) => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); const n = (i + (e.key === 'ArrowDown' ? 1 : 7)) % 8; setSel(n); document.getElementById('ing-' + n)?.focus(); } };
+  return html`<section id="ingredients"><div className="wrap">
+    <${Reveal}><p className="eyebrow">Ingredient transparency</p><h2>Every ingredient<br/>earns its place.</h2>
+    <p className="lede">Eight proposed ingredients. Select any one to see what it is, why it's in the can, and what we know and don't know yet.</p><//>
+    <div className="ing">
+      <div className="ilist" role="list">
+        ${INGREDIENTS.map((it, i) => html`<div key=${it.name} role="listitem" className=${`irow ${sel === i ? 'on' : ''}`}>
+          <button id=${'ing-' + i} aria-expanded=${sel === i} onClick=${() => setSel(i)} onKeyDown=${e => onKey(e, i)}>
+            <span className="n">${String(i + 1).padStart(2, '0')}</span><span className="nm">${it.name}</span><span className="t">${it.short}</span>
+          </button>
+          <div className="inline">${sel === i && html`<${Detail} it=${it} i=${i} />`}</div>
+        </div>`)}
+      </div>
+      <div className="idet side" style=${{ padding: 0, border: 0, background: 'none' }}><${Detail} it=${INGREDIENTS[sel]} i=${sel} key=${sel} /></div>
+    </div>
+    <p className="note">All quantities, ingredients and descriptions are preliminary and must be verified by a qualified beverage formulation specialist before production. Where an amount is not yet established, we say so.</p>
+  </div></section>`;
+}
+
+function Story() {
+  return html`<section id="story"><div className="wrap">
+    <${Reveal}><p className="eyebrow">Our story</p><h2>Nothing<br/>to hide<span>.</span></h2><//>
+    <div className="phil">
+      <${Reveal}>
+        <p>Most electrolyte drinks read like a chemistry exam: dyes, blends, and vitamins in doses nobody asked for.</p>
+        <p>hung. starts from the other end. Water, three electrolytes, a flavor worth finishing, and only what it takes to make it taste right. Hydration shouldn't require a complicated ingredient list.</p>
+        <p>If an ingredient can't explain itself, it doesn't make the can.</p>
+      <//>
+      <${Reveal} delay=${120}><ul className="nos">${NOS.map(([a, b]) => html`<li key=${a}>${a}<span>${b}</span></li>`)}</ul><//>
+    </div>
+    <${Reveal} className="count"><b>8</b><span>proposed ingredients. That's the whole list.</span><//>
+    <p className="note">Ingredient count reflects the current proposed formulation and may change after professional review.</p>
+  </div></section>`;
+}
+
+function Occasions() {
+  return html`<section id="occasions"><div className="wrap">
+    <${Reveal}><p className="eyebrow">When to reach for one</p><h2>Built for how<br/>you actually live.</h2><//>
+    <div className="occ">${OCCASIONS.map(([h, p], i) => html`<${Reveal} as="article" key=${h} delay=${(i % 3) * 90}>
+      <span className="ix">${String(i + 1).padStart(2, '0')}</span><span className="dot" aria-hidden="true"></span><h3>${h}</h3><p>${p}</p><//>`)}</div>
+  </div></section>`;
+}
+
+const PACKS = [
+  { q: 1, id: 'single', label: 'single can', price: 3.49 },
+  { q: 6, id: 'six', label: '6-pack', price: 17.99 },
+  { q: 12, id: 'twelve', label: '12-pack', price: 29.99, best: true }
+];
+const FIRST_CAN = ['Everyday hydration', 'After a workout', 'Between classes', 'After a night out', 'Other'];
+const money = n => '$' + n.toFixed(2);
+const perCan = p => money(Math.round((p.price / p.q) * 100) / 100);
+const SPECS = [['Flavor', 'blue raspberry'], ['Size', '12 fl oz (355 mL) per can'], ['Sodium', '400 mg'], ['Potassium', '200 mg'], ['Magnesium', '40 mg'], ['Sugar', '0 g'], ['Caffeine', '0 mg']];
+
+/* ---------- waitlist: Google Forms -> Google Sheets ----------
+   Public form IDs only, nothing secret. See README for how to fill these in. */
+const WAITLIST = {
+  formId: '__FORM_ID__', // from https://docs.google.com/forms/d/e/<formId>/viewform
+  entries: { email: '__E_EMAIL__', first_name: '__E_NAME__', pack: '__E_PACK__', first_can: '__E_FIRST__', consent: '__E_CONSENT__' }
+};
+const isSet = v => v && !v.startsWith('__');
+
+function Waitlist({ pack }) {
+  const blank = { email: '', name: '', occasion: '', consent: false, bot: '' };
+  const [f, setF] = useState(blank); const [err, setErr] = useState('');
+  const [sending, setSending] = useState(false); const [done, setDone] = useState(null);
+  const set = k => e => setF({ ...f, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value });
+  const submit = async e => {
+    e.preventDefault(); if (sending) return;
+    const email = f.email.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return setErr('enter a valid email address.');
+    if (!f.consent) return setErr('tick the box so we can email you about launch.');
+    setErr(''); setSending(true);
+    if (!isSet(WAITLIST.formId) || !isSet(WAITLIST.entries.email)) { setSending(false); return setErr('the waitlist opens in a few days. for first dibs now, email drinkhungco@gmail.com.'); }
+    if (f.bot) { setSending(false); setDone({ email, pack: pack.label }); return; } // bots get a fake success
+    const body = new URLSearchParams();
+    const put = (k, v) => { const id = WAITLIST.entries[k]; if (isSet(id) && v) body.append('entry.' + String(id).replace(/^entry\./, ''), v); };
+    put('email', email); put('first_name', f.name.trim()); put('pack', pack.label + ' · ' + money(pack.price)); put('first_can', f.occasion); put('consent', 'Yes');
+    try {
+      // Google Forms stores the row in the linked Sheet. no-cors means the reply can't be read, only network failures throw.
+      await fetch('https://docs.google.com/forms/d/e/' + WAITLIST.formId + '/formResponse', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+      setDone({ email, pack: pack.label }); setF(blank);
+    } catch (x) {
+      console.error('waitlist submission failed', x);
+      setErr("we couldn't save your spot, so nothing was stored. try again in a minute.");
+    } finally { setSending(false); }
+  };
+  if (done) return html`<div className="ok fade" role="status"><h3>you're on the list.</h3>
+    <p>we'll email ${done.email} when the ${done.pack} is ready.</p>
+    <p>no payment. no commitment. just first dibs.</p>
+    <p>questions about your pre-order? email <a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a></p>
+    <button className="btn ghost" style=${{ marginTop: 18 }} onClick=${() => setDone(null)}>add another</button></div>`;
+  return html`<form className="wl" id="waitlist" name="waitlist" onSubmit=${submit} noValidate>
+    <p className="pick">first dibs on: <b>${pack.label} · ${money(pack.price)}</b></p>
+    <div className="two">
+      <div className="fld"><label htmlFor="wl-email">Email</label><input id="wl-email" type="email" name="email" autoComplete="email" required value=${f.email} onInput=${set('email')} placeholder="you@email.com" /></div>
+      <div className="fld"><label htmlFor="wl-name">First name (optional)</label><input id="wl-name" name="first_name" autoComplete="given-name" value=${f.name} onInput=${set('name')} /></div>
+    </div>
+    <div className="fld"><label htmlFor="wl-occ">Where would you drink your first can? (optional)</label>
+      <select id="wl-occ" name="first_can" value=${f.occasion} onChange=${set('occasion')}><option value="">Choose one</option>${FIRST_CAN.map(h => html`<option key=${h}>${h}</option>`)}</select></div>
+    <p hidden><label>Leave this empty <input name="bot-field" tabIndex="-1" autoComplete="off" value=${f.bot} onInput=${set('bot')} /></label></p>
+    <label className="chk"><input type="checkbox" name="marketing_consent" checked=${f.consent} onChange=${set('consent')} /> Yes, email me about the hung. launch, including marketing emails. Unsubscribe anytime.</label>
+    <div className="err" role="alert">${err}</div>
+    <button className="btn" type="submit" disabled=${sending}>${sending ? 'joining…' : 'join the waitlist'}</button>
+    <p className="dibs">no payment. no commitment. just first dibs.</p>
+    <p className="pick" style=${{ textAlign: 'center' }}>questions? <a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a></p>
+  </form>`;
+}
+
+function Product() {
+  const [q, setQ] = useState(12);
+  const pack = PACKS.find(p => p.q === q);
+  return html`<section id="product"><div className="wrap prod">
+    <div className="packbox"><${Stage} kind="pack" qty=${q} /></div>
+    <div>
+      <p className="eyebrow">The first flavor</p>
+      <div className="pname">hung. <span>—</span> blue raspberry</div>
+      <fieldset className="packs"><legend>Choose your pack</legend>
+        ${PACKS.map(p => html`<label key=${p.id} className=${'pk' + (p.q === q ? ' on' : '')}>
+          <input type="radio" name="pack" value=${p.id} checked=${p.q === q} onChange=${() => setQ(p.q)} />
+          <span className="q">${p.label}</span>
+          <span className="p">${money(p.price)}</span>
+          <span className="u">${perCan(p)} / can</span>
+          ${p.best && html`<span className="bv">best value</span>`}
+        </label>`)}
+      </fieldset>
+      <div className="sum" aria-live="polite">
+        <b>${money(pack.price)}</b>
+        <div><span className="l1">${pack.q === 1 ? '1 can' : pack.q + ' cans'} · ${perCan(pack)} per can</span><span className="l2">Proposed pricing · shipping calculated separately</span></div>
+      </div>
+      <${Waitlist} pack=${pack} />
+      <div className="specs"><h3>Proposed formulation specifications</h3>
+        <ul className="spec">${SPECS.map(([k, v]) => html`<li key=${k}>${k}<span>${v}</span></li>`)}</ul>
+        <p className="note" style=${{ marginTop: 12 }}>These specifications are proposed until the final formulation is validated by a qualified beverage formulation specialist.</p>
+      </div>
+    </div>
+  </div></section>`;
+}
+
+function Footer() {
+  return html`<footer><div className="wrap">
+    <div className="fbig">hung.</div>
+    <div className="fgrid">
+      <div><p className="tag2">holy sh*t, i’m hung.</p></div>
+      <div><h4>Explore</h4><a href="#ingredients">Ingredients</a><a href="#story">Our story</a><a href="#waitlist">Waitlist</a></div>
+      <div><h4>Contact & social</h4><a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a><a href="#top">Instagram<span className="soon">coming soon</span></a><a href="#top">TikTok<span className="soon">coming soon</span></a></div>
+    </div>
+    <div className="legal"><p>Concept prototype. All ingredient quantities, nutritional values, ingredient counts and labeling are proposed and must be verified by a qualified beverage formulation specialist before commercial production. hung. is not intended to diagnose, treat, cure or prevent any disease.</p><p>© ${new Date().getFullYear()} hung.</p></div>
+  </div></footer>`;
+}
+
+function App() {
+  return html`<${Nav} /><main><${Hero} /><${Electrolytes} /><${Ingredients} /><${Story} /><${Occasions} /><${Product} /></main><${Footer} />`;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(html`<${App} />`);
+}
+</script>
+</body>
+</html>
