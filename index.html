@@ -9,20 +9,20 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<!-- social sharing: https://hamburgerowen-cmyk.github.io/hung-website/ is the full site address, ending in a slash -->
+<!-- social sharing: https://drinkhungco.com/ is the full site address, ending in a slash -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="hung.">
 <meta property="og:title" content="hung. — holy sh*t, i’m hung.">
 <meta property="og:description" content="A clean electrolyte drink in blue raspberry. Zero sugar, zero caffeine, nothing to hide. Join the waitlist.">
-<meta property="og:url" content="https://hamburgerowen-cmyk.github.io/hung-website/">
-<meta property="og:image" content="https://hamburgerowen-cmyk.github.io/hung-website/og-image.png">
+<meta property="og:url" content="https://drinkhungco.com/">
+<meta property="og:image" content="https://drinkhungco.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="hung. — holy sh*t, i’m hung. Electrolyte drink, blue raspberry.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="hung. — holy sh*t, i’m hung.">
 <meta name="twitter:description" content="A clean electrolyte drink in blue raspberry. Zero sugar, zero caffeine, nothing to hide.">
-<meta name="twitter:image" content="https://hamburgerowen-cmyk.github.io/hung-website/og-image.png">
+<meta name="twitter:image" content="https://drinkhungco.com/og-image.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.0.18/index.css">
 <style>
 :root{color-scheme:light;--blue:#A6CFF0;--blue-d:#7fb4df;--bg:#F8F8F5;--ink:#111111;--al:#C4C4C4;--mute:#5d5d5a;--rule:rgba(17,17,17,.14);--f:"Inter Variable",Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}
@@ -870,13 +870,9 @@ const money = n => '$' + n.toFixed(2);
 const perCan = p => money(Math.round((p.price / p.q) * 100) / 100);
 const SPECS = [['Flavor', 'blue raspberry'], ['Size', '12 fl oz (355 mL) per can'], ['Sodium', '400 mg'], ['Potassium', '200 mg'], ['Magnesium', '40 mg'], ['Sugar', '0 g'], ['Caffeine', '0 mg']];
 
-/* ---------- waitlist: Google Forms -> Google Sheets ----------
-   Public form IDs only, nothing secret. See README for how to fill these in. */
-const WAITLIST = {
-  formId: '__FORM_ID__', // from https://docs.google.com/forms/d/e/<formId>/viewform
-  entries: { email: '__E_EMAIL__', first_name: '__E_NAME__', pack: '__E_PACK__', first_can: '__E_FIRST__', consent: '__E_CONSENT__' }
-};
-const isSet = v => v && !v.startsWith('__');
+/* ---------- waitlist: every signup is emailed to drinkhungco@gmail.com ----------
+   Uses FormSubmit (formsubmit.co): free, no account, no backend. The address is already public on this page. */
+const WAITLIST_TO = 'drinkhungco@gmail.com';
 
 function Waitlist({ pack }) {
   const blank = { email: '', name: '', occasion: '', consent: false, bot: '' };
@@ -889,14 +885,15 @@ function Waitlist({ pack }) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return setErr('enter a valid email address.');
     if (!f.consent) return setErr('tick the box so we can email you about launch.');
     setErr(''); setSending(true);
-    if (!isSet(WAITLIST.formId) || !isSet(WAITLIST.entries.email)) { setSending(false); return setErr('the waitlist opens in a few days. for first dibs now, email drinkhungco@gmail.com.'); }
     if (f.bot) { setSending(false); setDone({ email, pack: pack.label }); return; } // bots get a fake success
-    const body = new URLSearchParams();
-    const put = (k, v) => { const id = WAITLIST.entries[k]; if (isSet(id) && v) body.append('entry.' + String(id).replace(/^entry\./, ''), v); };
-    put('email', email); put('first_name', f.name.trim()); put('pack', pack.label + ' · ' + money(pack.price)); put('first_can', f.occasion); put('consent', 'Yes');
     try {
-      // Google Forms stores the row in the linked Sheet. no-cors means the reply can't be read, only network failures throw.
-      await fetch('https://docs.google.com/forms/d/e/' + WAITLIST.formId + '/formResponse', { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() });
+      const r = await fetch('https://formsubmit.co/ajax/' + WAITLIST_TO, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ _subject: 'New hung. waitlist signup: ' + email, _template: 'table', _captcha: 'false', email, first_name: f.name.trim() || '(not given)', pack: pack.label + ' · ' + money(pack.price), first_can: f.occasion || '(not given)', marketing_consent: 'yes', signed_up: new Date().toLocaleString() })
+      });
+      const j = await r.json().catch(() => ({}));
+      // FormSubmit answers success: "true" only when the email was accepted; anything else means it wasn't sent
+      if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || 'HTTP ' + r.status);
       setDone({ email, pack: pack.label }); setF(blank);
     } catch (x) {
       console.error('waitlist submission failed', x);
