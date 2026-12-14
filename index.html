@@ -159,10 +159,10 @@ h2{font-size:clamp(38px,5.6vw,76px);line-height:1;letter-spacing:-.05em;font-wei
 
 <style>
 /* occasions */
-.occ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--ink)}
+.occ{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--ink)}
 .occ article{padding:32px 28px 40px 0;border-bottom:1px solid var(--rule);position:relative;transition:background .35s}
-.occ article:not(:nth-child(3n)){border-right:1px solid var(--rule)}
-.occ article:not(:nth-child(3n+1)){padding-left:28px}
+.occ article:not(:nth-child(2n)){border-right:1px solid var(--rule)}
+.occ article:not(:nth-child(2n+1)){padding-left:28px}
 .occ article:hover{background:rgba(166,207,240,.28)}
 .occ .ix{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
 .occ h3{font-size:clamp(26px,2.6vw,36px);letter-spacing:-.04em;line-height:1.05;margin-top:56px;font-weight:700}
@@ -687,9 +687,7 @@ const OCCASIONS = [
   ['Everyday hydration.', 'No occasion required. Zero sugar, zero caffeine, and a can you actually want on your desk.'],
   ['After a workout.', 'Put back the fluid and sodium you sweat out, without the sugar of a classic sports drink.'],
   ['Between classes.', 'Three-hour lectures, back-to-back meetings, the long walk across campus. Something cold that is not another iced coffee.'],
-  ['While traveling.', 'Cabin air is dry and travel days run long. One fits in the bag.'],
-  ['During festivals.', 'Long days, full sun, on your feet. Something cold between sets.'],
-  ['After a long day.', 'Not every recovery has a finish line. Sometimes it is the walk home.']
+  ['After a night out.', 'Late nights, loud rooms, the walk home. Something cold and clean before you call it.']
 ];
 const NOS = [['No artificial colors', 'The drink is clear'], ['No artificial sweeteners', 'Monk fruit only'], ['No caffeine', '0 mg'], ['No proprietary blends', 'Every ingredient named'], ['No vitamin megadoses', 'None added'], ['No unnecessary ingredients', 'Eight, proposed'], ['No unsupported health claims', 'Ever']];
 
@@ -855,7 +853,7 @@ function Story() {
 function Occasions() {
   return html`<section id="occasions"><div className="wrap">
     <${Reveal}><p className="eyebrow">When to reach for one</p><h2>Built for how<br/>you actually live.</h2><//>
-    <div className="occ">${OCCASIONS.map(([h, p], i) => html`<${Reveal} as="article" key=${h} delay=${(i % 3) * 90}>
+    <div className="occ">${OCCASIONS.map(([h, p], i) => html`<${Reveal} as="article" key=${h} delay=${(i % 2) * 90}>
       <span className="ix">${String(i + 1).padStart(2, '0')}</span><span className="dot" aria-hidden="true"></span><h3>${h}</h3><p>${p}</p><//>`)}</div>
   </div></section>`;
 }
@@ -865,7 +863,7 @@ const PACKS = [
   { q: 6, id: 'six', label: '6-pack', price: 17.99 },
   { q: 12, id: 'twelve', label: '12-pack', price: 29.99, best: true }
 ];
-const FIRST_CAN = ['Everyday hydration', 'After a workout', 'Between classes', 'While traveling', 'During festivals', 'After a long day', 'Other'];
+const FIRST_CAN = ['Everyday hydration', 'After a workout', 'Between classes', 'After a night out', 'Other'];
 const money = n => '$' + n.toFixed(2);
 const perCan = p => money(Math.round((p.price / p.q) * 100) / 100);
 const SPECS = [['Flavor', 'blue raspberry'], ['Size', '12 fl oz (355 mL) per can'], ['Sodium', '400 mg'], ['Potassium', '200 mg'], ['Magnesium', '40 mg'], ['Sugar', '0 g'], ['Caffeine', '0 mg']];
