@@ -43,6 +43,12 @@ h1,h2,.pname,.btn,.occ h3,.idet .big,.ok h3,.tag2{text-transform:lowercase}
 </style>
 <style>
 /* simple demand-test layout */
+.ing-toggle{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-decoration-color:var(--blue-d);text-decoration-thickness:2px;text-underline-offset:4px}
+.ing-toggle b{color:var(--ink);font-weight:650}
+.ing-list{list-style:none;counter-reset:i;margin:16px 0 0;padding:0;max-width:500px;border-top:1px solid var(--ink)}
+.ing-list li{counter-increment:i;display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
+.ing-list li span:before{content:counter(i,decimal-leading-zero);font-size:12px;color:var(--mute);margin-right:12px;font-variant-numeric:tabular-nums}
+.ing-list small{font-size:13px;color:var(--mute);text-align:right}
 .ctrls,.hint{display:none!important}
 .nav-cta{margin-left:auto}
 .hero .wrap{min-height:calc(100vh - 64px)}
@@ -792,6 +798,7 @@ function Nav() {
 }
 
 function Hero() {
+  const [open, setOpen] = useState(false);
   return html`<header className="hero" id="top">
     <div className="wrap">
       <div>
@@ -799,7 +806,11 @@ function Hero() {
         <h1>holy sh*t, i’m hung.</h1>
         <p className="sub">A clean electrolyte drink. Zero sugar, zero caffeine, nothing to hide.</p>
         <${Waitlist} />
-        <div className="facts"><span><b>400 mg</b> sodium</span><span><b>0 g</b> sugar</span><span><b>0 mg</b> caffeine</span><span><b>8</b> ingredients</span></div>
+        <div className="facts"><span><b>400 mg</b> sodium</span><span><b>0 g</b> sugar</span><span><b>0 mg</b> caffeine</span><button type="button" className="ing-toggle" aria-expanded=${open} aria-controls="ing-list" onClick=${() => setOpen(!open)}><b>8</b> ingredients <span aria-hidden="true">${open ? '−' : '+'}</span></button></div>
+        ${open && html`<ol className="ing-list fade" id="ing-list">
+          ${INGREDIENTS.map(it => html`<li key=${it.name}><span>${it.name}</span><small>${it.ev ? 'under evaluation' : it.short.toLowerCase()}</small></li>`)}
+        </ol>`}
+        ${open && html`<p className="fine">Proposed formula. Amounts are targets pending lab testing with a beverage formulator.</p>`}
       </div>
       <div className="stagebox"><${Stage} kind="can" /></div>
     </div>
