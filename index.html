@@ -865,14 +865,14 @@ const PACKS = [
   { q: 6, id: 'six', label: '6-pack', price: 17.99 },
   { q: 12, id: 'twelve', label: '12-pack', price: 29.99, best: true }
 ];
-const FIRST_CAN = ['Everyday hydration', 'After a workout', 'Between classes', 'After a night out', 'Other'];
+const FIRST_CAN = ['Everyday hydration', 'After a workout', 'Between classes', 'While traveling', 'During festivals', 'After a long day', 'Other'];
 const money = n => '$' + n.toFixed(2);
 const perCan = p => money(Math.round((p.price / p.q) * 100) / 100);
 const SPECS = [['Flavor', 'blue raspberry'], ['Size', '12 fl oz (355 mL) per can'], ['Sodium', '400 mg'], ['Potassium', '200 mg'], ['Magnesium', '40 mg'], ['Sugar', '0 g'], ['Caffeine', '0 mg']];
 
 /* ---------- waitlist: every signup is emailed to drinkhungco@gmail.com ----------
    Uses FormSubmit (formsubmit.co): free, no account, no backend. The address is already public on this page. */
-const WAITLIST_TO = 'drinkhungco@gmail.com';
+const WAITLIST_TO = '51b75af5bb20815e3580e05f2eceb385'; // FormSubmit alias for drinkhungco@gmail.com (keeps the address off the page)
 
 function Waitlist({ pack }) {
   const blank = { email: '', name: '', occasion: '', consent: false, bot: '' };
