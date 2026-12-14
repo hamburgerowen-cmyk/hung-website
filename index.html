@@ -41,6 +41,28 @@ button,input,select{font:inherit;color:inherit}
 h1,h2,.pname,.btn,.occ h3,.idet .big,.ok h3,.tag2{text-transform:lowercase}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 </style>
+<style>
+/* simple demand-test layout */
+.ctrls,.hint{display:none!important}
+.nav-cta{margin-left:auto}
+.hero .wrap{min-height:calc(100vh - 64px)}
+.hero-form{display:flex;gap:10px;margin-top:34px;max-width:500px}
+.hero-form input{flex:1;min-height:54px;padding:0 16px;font-size:16px;border:1px solid rgba(17,17,17,.3);border-radius:2px;background:#fff}
+.hero-form input:focus{outline:2px solid var(--ink);outline-offset:0;border-color:var(--ink)}
+.hero-form .btn{min-height:54px}
+.occ-pick{display:block;width:100%;max-width:500px;min-height:46px;margin-top:10px;padding:0 12px;font-size:15px;color:var(--mute);border:1px solid rgba(17,17,17,.18);border-radius:2px;background:#fff}
+.hero .err{margin-top:8px}
+.fine{font-size:13px;color:var(--mute);margin-top:4px}
+.hero .ok{max-width:500px;margin-top:34px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer.mini{background:var(--blue);padding:28px 0}
+footer.mini .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 28px}
+footer.mini .logo{font-size:22px}
+footer.mini a{text-decoration:none}footer.mini a:hover{text-decoration:underline}
+.legal-mini{flex-basis:100%;font-size:12px;color:#24435c}
+@media(max-width:820px){nav.top .btn.nav-cta{display:inline-flex;min-height:40px}}
+@media(max-width:560px){.hero-form{flex-direction:column}}
+</style>
 </head>
 <body>
 <style>
@@ -746,118 +768,6 @@ function Stage({ kind, qty }) {
 }
 
 /* ---------- sections ---------- */
-function Nav() {
-  const [open, setOpen] = useState(false);
-  const links = [['#electrolytes', 'Electrolytes'], ['#ingredients', 'Ingredients'], ['#story', 'Our story'], ['#product', 'Shop']];
-  const close = () => setOpen(false);
-  return html`<div className="proto"><b>Concept prototype.</b> hung. is in development and not yet for sale. Formulation values are proposed targets.</div>
-  <nav className="top" aria-label="Main">
-    <div className="wrap">
-      <a className="logo" href="#top" aria-label="hung. home">hung.</a>
-      <div className="links">${links.map(([h, t]) => html`<a key=${h} href=${h}>${t}</a>`)}</div>
-      <a className="btn" href="#waitlist">join the waitlist</a>
-      <button className="menu" aria-expanded=${open} aria-controls="drawer" onClick=${() => setOpen(!open)}>${open ? 'Close' : 'Menu'}</button>
-    </div>
-    <div id="drawer" className=${`drawer wrap ${open ? 'open' : ''}`}>
-      ${links.map(([h, t]) => html`<a key=${h} href=${h} onClick=${close}>${t}</a>`)}
-      <a className="btn" href="#waitlist" onClick=${close}>join the waitlist</a>
-    </div>
-  </nav>`;
-}
-
-function Hero() {
-  return html`<header className="hero" id="top">
-    <div className="wrap">
-      <div>
-        <p className="kicker"><i></i>electrolyte drink · blue raspberry</p>
-        <h1>holy sh*t, i’m hung.</h1>
-        <p className="sub">Clean hydration. Essential electrolytes. Nothing to hide.</p>
-        <div className="cta"><a className="btn" href="#waitlist">join the waitlist</a><a className="btn ghost" href="#ingredients">see every ingredient</a></div>
-        <div className="facts"><span><b>400 mg</b> sodium</span><span><b>200 mg</b> potassium</span><span><b>40 mg</b> magnesium</span><span><b>0 g</b> sugar</span><span><b>0 mg</b> caffeine</span></div>
-      </div>
-      <div className="stagebox">
-        <p className="hint">Drag to turn · Pinch or ⌘/Ctrl + scroll to zoom</p>
-        <${Stage} kind="can" />
-      </div>
-    </div>
-  </header>`;
-}
-
-function Electrolytes() {
-  const [ref, seen] = useInView({ threshold: 0.3 });
-  return html`<section id="electrolytes"><div className="wrap">
-    <${Reveal}><p className="eyebrow">Per 12 fl oz can</p><h2>Three electrolytes.<br/>Dosed with intent.</h2>
-    <p className="lede">The minerals your body uses to manage fluid, in amounts that make sense for everyday drinking. No extras riding along.</p><//>
-    <div className="ely" ref=${ref}>
-      ${ELECTROLYTES.map((e, i) => html`<${Reveal} key=${e.el} delay=${i * 120}>
-        <div className="num"><${Count} to=${e.n} start=${seen} /><small>mg</small></div>
-        <h3>${e.el}</h3><p>${e.body}</p>
-        <div className="dv"><span><i style=${{ width: seen ? Math.max(e.dv, 2) * 4 + '%' : 0 }}></i></span>≈${e.dv}% DV</div>
-      <//>`)}
-    </div>
-    <p className="note">Proposed formulation targets, pending lab testing and verification. % Daily Value is approximate, based on FDA Daily Values of 2,300 mg sodium, 4,700 mg potassium and 420 mg magnesium, and shown for reference only. Bar length is scaled ×4 for legibility.</p>
-  </div></section>`;
-}
-
-function Detail({ it, i }) {
-  return html`<div className="idet fade" key=${i} aria-live="polite">
-    <p className="eyebrow">Ingredient ${String(i + 1).padStart(2, '0')} of 08</p>
-    <div className="big">${it.name}</div>
-    <span className=${`tag ${it.ev ? 'ev' : ''}`}>${it.tag}</span>
-    <dl>
-      <dt>What it is</dt><dd>${it.what}</dd>
-      <dt>Why it's here</dt><dd>${it.why}</dd>
-      <dt>Purpose</dt><dd>${it.purpose}</dd>
-      <dt>Quantity</dt><dd>${it.qty}</dd>
-      <dt>The science</dt><dd>${it.sci}</dd>
-    </dl>
-  </div>`;
-}
-function Ingredients() {
-  const [sel, setSel] = useState(1);
-  const onKey = (e, i) => { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); const n = (i + (e.key === 'ArrowDown' ? 1 : 7)) % 8; setSel(n); document.getElementById('ing-' + n)?.focus(); } };
-  return html`<section id="ingredients"><div className="wrap">
-    <${Reveal}><p className="eyebrow">Ingredient transparency</p><h2>Every ingredient<br/>earns its place.</h2>
-    <p className="lede">Eight proposed ingredients. Select any one to see what it is, why it's in the can, and what we know and don't know yet.</p><//>
-    <div className="ing">
-      <div className="ilist" role="list">
-        ${INGREDIENTS.map((it, i) => html`<div key=${it.name} role="listitem" className=${`irow ${sel === i ? 'on' : ''}`}>
-          <button id=${'ing-' + i} aria-expanded=${sel === i} onClick=${() => setSel(i)} onKeyDown=${e => onKey(e, i)}>
-            <span className="n">${String(i + 1).padStart(2, '0')}</span><span className="nm">${it.name}</span><span className="t">${it.short}</span>
-          </button>
-          <div className="inline">${sel === i && html`<${Detail} it=${it} i=${i} />`}</div>
-        </div>`)}
-      </div>
-      <div className="idet side" style=${{ padding: 0, border: 0, background: 'none' }}><${Detail} it=${INGREDIENTS[sel]} i=${sel} key=${sel} /></div>
-    </div>
-    <p className="note">All quantities, ingredients and descriptions are preliminary and must be verified by a qualified beverage formulation specialist before production. Where an amount is not yet established, we say so.</p>
-  </div></section>`;
-}
-
-function Story() {
-  return html`<section id="story"><div className="wrap">
-    <${Reveal}><p className="eyebrow">Our story</p><h2>Nothing<br/>to hide<span>.</span></h2><//>
-    <div className="phil">
-      <${Reveal}>
-        <p>Most electrolyte drinks read like a chemistry exam: dyes, blends, and vitamins in doses nobody asked for.</p>
-        <p>hung. starts from the other end. Water, three electrolytes, a flavor worth finishing, and only what it takes to make it taste right. Hydration shouldn't require a complicated ingredient list.</p>
-        <p>If an ingredient can't explain itself, it doesn't make the can.</p>
-      <//>
-      <${Reveal} delay=${120}><ul className="nos">${NOS.map(([a, b]) => html`<li key=${a}>${a}<span>${b}</span></li>`)}</ul><//>
-    </div>
-    <${Reveal} className="count"><b>8</b><span>proposed ingredients. That's the whole list.</span><//>
-    <p className="note">Ingredient count reflects the current proposed formulation and may change after professional review.</p>
-  </div></section>`;
-}
-
-function Occasions() {
-  return html`<section id="occasions"><div className="wrap">
-    <${Reveal}><p className="eyebrow">When to reach for one</p><h2>Built for how<br/>you actually live.</h2><//>
-    <div className="occ">${OCCASIONS.map(([h, p], i) => html`<${Reveal} as="article" key=${h} delay=${(i % 2) * 90}>
-      <span className="ix">${String(i + 1).padStart(2, '0')}</span><span className="dot" aria-hidden="true"></span><h3>${h}</h3><p>${p}</p><//>`)}</div>
-  </div></section>`;
-}
-
 const PACKS = [
   { q: 1, id: 'single', label: 'single can', price: 3.49 },
   { q: 6, id: 'six', label: '6-pack', price: 17.99 },
@@ -872,99 +782,82 @@ const SPECS = [['Flavor', 'blue raspberry'], ['Size', '12 fl oz (355 mL) per can
    Uses FormSubmit (formsubmit.co): free, no account, no backend. The address is already public on this page. */
 const WAITLIST_TO = '51b75af5bb20815e3580e05f2eceb385'; // FormSubmit alias for drinkhungco@gmail.com (keeps the address off the page)
 
-function Waitlist({ pack }) {
-  const blank = { email: '', name: '', occasion: '', consent: false, bot: '' };
-  const [f, setF] = useState(blank); const [err, setErr] = useState('');
-  const [sending, setSending] = useState(false); const [done, setDone] = useState(null);
-  const set = k => e => setF({ ...f, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value });
+function Nav() {
+  return html`<nav className="top" aria-label="Main">
+    <div className="wrap">
+      <a className="logo" href="#top" aria-label="hung. home">hung.</a>
+      <a className="btn nav-cta" href="#waitlist">get first dibs</a>
+    </div>
+  </nav>`;
+}
+
+function Hero() {
+  return html`<header className="hero" id="top">
+    <div className="wrap">
+      <div>
+        <p className="kicker"><i></i>electrolyte drink · blue raspberry · coming soon</p>
+        <h1>holy sh*t, i’m hung.</h1>
+        <p className="sub">A clean electrolyte drink. Zero sugar, zero caffeine, nothing to hide.</p>
+        <${Waitlist} />
+        <div className="facts"><span><b>400 mg</b> sodium</span><span><b>0 g</b> sugar</span><span><b>0 mg</b> caffeine</span><span><b>8</b> ingredients</span></div>
+      </div>
+      <div className="stagebox"><${Stage} kind="can" /></div>
+    </div>
+  </header>`;
+}
+
+function Waitlist() {
+  const [email, setEmail] = useState(''); const [occ, setOcc] = useState(''); const [bot, setBot] = useState('');
+  const [err, setErr] = useState(''); const [sending, setSending] = useState(false); const [done, setDone] = useState(false);
   const submit = async e => {
     e.preventDefault(); if (sending) return;
-    const email = f.email.trim();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return setErr('enter a valid email address.');
-    if (!f.consent) return setErr('tick the box so we can email you about launch.');
+    const em = email.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) return setErr('enter a valid email address.');
     setErr(''); setSending(true);
-    if (f.bot) { setSending(false); setDone({ email, pack: pack.label }); return; } // bots get a fake success
+    if (bot) { setSending(false); setDone(true); return; } // bots get a fake success
     try {
       const r = await fetch('https://formsubmit.co/ajax/' + WAITLIST_TO, {
         method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ _subject: 'New hung. waitlist signup: ' + email, _template: 'table', _captcha: 'false', email, first_name: f.name.trim() || '(not given)', pack: pack.label + ' · ' + money(pack.price), first_can: f.occasion || '(not given)', marketing_consent: 'yes', signed_up: new Date().toLocaleString() })
+        body: JSON.stringify({ _subject: 'New hung. waitlist signup: ' + em, _template: 'table', _captcha: 'false', email: em, first_can: occ || '(not given)', signed_up: new Date().toLocaleString() })
       });
       const j = await r.json().catch(() => ({}));
-      // FormSubmit answers success: "true" only when the email was accepted; anything else means it wasn't sent
+      // FormSubmit answers success: "true" only when the email was accepted
       if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || 'HTTP ' + r.status);
-      setDone({ email, pack: pack.label }); setF(blank);
+      setDone(true);
     } catch (x) {
       console.error('waitlist submission failed', x);
-      setErr("we couldn't save your spot, so nothing was stored. try again in a minute.");
+      setErr("that didn't go through. try again in a minute.");
     } finally { setSending(false); }
   };
-  if (done) return html`<div className="ok fade" role="status"><h3>you're on the list.</h3>
-    <p>we'll email ${done.email} when the ${done.pack} is ready.</p>
-    <p>no payment. no commitment. just first dibs.</p>
-    <p>questions about your pre-order? email <a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a></p>
-    <button className="btn ghost" style=${{ marginTop: 18 }} onClick=${() => setDone(null)}>add another</button></div>`;
-  return html`<form className="wl" id="waitlist" name="waitlist" onSubmit=${submit} noValidate>
-    <p className="pick">first dibs on: <b>${pack.label} · ${money(pack.price)}</b></p>
-    <div className="two">
-      <div className="fld"><label htmlFor="wl-email">Email</label><input id="wl-email" type="email" name="email" autoComplete="email" required value=${f.email} onInput=${set('email')} placeholder="you@email.com" /></div>
-      <div className="fld"><label htmlFor="wl-name">First name (optional)</label><input id="wl-name" name="first_name" autoComplete="given-name" value=${f.name} onInput=${set('name')} /></div>
+  if (done) return html`<div className="ok fade" role="status" id="waitlist"><h3>you're on the list.</h3><p>we'll email you the moment hung. drops. first dibs is yours.</p></div>`;
+  return html`<form className="wl" id="waitlist" onSubmit=${submit} noValidate>
+    <div className="hero-form">
+      <label className="sr" htmlFor="wl-email">Email</label>
+      <input id="wl-email" type="email" name="email" autoComplete="email" placeholder="you@email.com" value=${email} onInput=${e => setEmail(e.target.value)} />
+      <button className="btn" type="submit" disabled=${sending}>${sending ? 'joining…' : 'get first dibs'}</button>
     </div>
-    <div className="fld"><label htmlFor="wl-occ">Where would you drink your first can? (optional)</label>
-      <select id="wl-occ" name="first_can" value=${f.occasion} onChange=${set('occasion')}><option value="">Choose one</option>${FIRST_CAN.map(h => html`<option key=${h}>${h}</option>`)}</select></div>
-    <p hidden><label>Leave this empty <input name="bot-field" tabIndex="-1" autoComplete="off" value=${f.bot} onInput=${set('bot')} /></label></p>
-    <label className="chk"><input type="checkbox" name="marketing_consent" checked=${f.consent} onChange=${set('consent')} /> Yes, email me about the hung. launch, including marketing emails. Unsubscribe anytime.</label>
+    <select className="occ-pick" aria-label="Where would you drink your first can? (optional)" value=${occ} onChange=${e => setOcc(e.target.value)}>
+      <option value="">Where would you drink your first can? (optional)</option>
+      ${FIRST_CAN.map(h => html`<option key=${h}>${h}</option>`)}
+    </select>
+    <p hidden><label>Leave this empty <input name="_honey" tabIndex="-1" autoComplete="off" value=${bot} onInput=${e => setBot(e.target.value)} /></label></p>
     <div className="err" role="alert">${err}</div>
-    <button className="btn" type="submit" disabled=${sending}>${sending ? 'joining…' : 'join the waitlist'}</button>
-    <p className="dibs">no payment. no commitment. just first dibs.</p>
-    <p className="pick" style=${{ textAlign: 'center' }}>questions? <a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a></p>
+    <p className="fine">No payment, no spam. Just an email when it drops. Unsubscribe anytime.</p>
   </form>`;
 }
 
-function Product() {
-  const [q, setQ] = useState(12);
-  const pack = PACKS.find(p => p.q === q);
-  return html`<section id="product"><div className="wrap prod">
-    <div className="packbox"><${Stage} kind="pack" qty=${q} /></div>
-    <div>
-      <p className="eyebrow">The first flavor</p>
-      <div className="pname">hung. <span>—</span> blue raspberry</div>
-      <fieldset className="packs"><legend>Choose your pack</legend>
-        ${PACKS.map(p => html`<label key=${p.id} className=${'pk' + (p.q === q ? ' on' : '')}>
-          <input type="radio" name="pack" value=${p.id} checked=${p.q === q} onChange=${() => setQ(p.q)} />
-          <span className="q">${p.label}</span>
-          <span className="p">${money(p.price)}</span>
-          <span className="u">${perCan(p)} / can</span>
-          ${p.best && html`<span className="bv">best value</span>`}
-        </label>`)}
-      </fieldset>
-      <div className="sum" aria-live="polite">
-        <b>${money(pack.price)}</b>
-        <div><span className="l1">${pack.q === 1 ? '1 can' : pack.q + ' cans'} · ${perCan(pack)} per can</span><span className="l2">Proposed pricing · shipping calculated separately</span></div>
-      </div>
-      <${Waitlist} pack=${pack} />
-      <div className="specs"><h3>Proposed formulation specifications</h3>
-        <ul className="spec">${SPECS.map(([k, v]) => html`<li key=${k}>${k}<span>${v}</span></li>`)}</ul>
-        <p className="note" style=${{ marginTop: 12 }}>These specifications are proposed until the final formulation is validated by a qualified beverage formulation specialist.</p>
-      </div>
-    </div>
-  </div></section>`;
-}
-
 function Footer() {
-  return html`<footer><div className="wrap">
-    <div className="fbig">hung.</div>
-    <div className="fgrid">
-      <div><p className="tag2">holy sh*t, i’m hung.</p></div>
-      <div><h4>Explore</h4><a href="#ingredients">Ingredients</a><a href="#story">Our story</a><a href="#waitlist">Waitlist</a></div>
-      <div><h4>Contact & social</h4><a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a><a href="#top">Instagram<span className="soon">coming soon</span></a><a href="#top">TikTok<span className="soon">coming soon</span></a></div>
-    </div>
-    <div className="legal"><p>Concept prototype. All ingredient quantities, nutritional values, ingredient counts and labeling are proposed and must be verified by a qualified beverage formulation specialist before commercial production. hung. is not intended to diagnose, treat, cure or prevent any disease.</p><p>© ${new Date().getFullYear()} hung.</p></div>
+  return html`<footer className="mini"><div className="wrap">
+    <span className="logo">hung.</span>
+    <a href="mailto:drinkhungco@gmail.com">drinkhungco@gmail.com</a>
+    <span className="legal-mini">In development, not yet for sale. Proposed formula, pending lab verification. Not intended to diagnose, treat, cure or prevent any disease. © ${new Date().getFullYear()} hung.</span>
   </div></footer>`;
 }
 
 function App() {
-  return html`<${Nav} /><main><${Hero} /><${Electrolytes} /><${Ingredients} /><${Story} /><${Occasions} /><${Product} /></main><${Footer} />`;
+  return html`<${Nav} /><main><${Hero} /></main><${Footer} />`;
 }
+
 ReactDOM.createRoot(document.getElementById('root')).render(html`<${App} />`);
 }
 </script>
